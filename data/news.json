@@ -1,6 +1,6 @@
 {
   "source": "네이버 뉴스 검색 API",
-  "syncedAt": "2026-12-30T04:58:15.623Z",
+  "syncedAt": "2026-12-31T05:01:29.928Z",
   "queries": [
     {
       "query": "청년정책",
@@ -26,472 +26,715 @@
   "total": 91,
   "items": [
     {
-      "title": "사순문 장흥군수 &quot;2027년, 군민이 체감하는 변화 만들겠다&quot;",
-      "originallink": "https://www.nocutnews.co.kr/news/6629072?utm_source=naver&utm_medium=article&utm_campaign=20261230135628",
-      "link": "https://n.news.naver.com/mnews/article/079/0004225262?sid=102",
-      "description": "<b>청년</b>센터와 <b>청년</b>발전협의체를 중심으로 <b>정책</b> 소통도 강화한다. 아이 키우기 좋은 환경을 위해 가족센터와 키즈카페, 키즈랜드, 우드랜드 목재놀이터 등 놀이공간을 확충한다. 어르신을 위한 의료·요양 통합돌봄도... ",
-      "pubDate": "Wed, 30 Dec 2026 13:57:00 +0900",
+      "title": "[신년사] 장기수 천안시장 &quot;성장·행복·변화로 천안대전환…미래 10년 ...",
+      "originallink": "https://www.goodmorningcc.com/news/articleView.html?idxno=458651",
+      "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458651",
+      "description": "반도체와 인공지능을 중심으로 산업구조를 고도화하고, 정부의 미래산업 <b>정책</b>에 선제적으로 대응하여 국가... 24시간 소아진료와 야간돌봄을 강화하고, <b>청년</b>의 취업과 정착, 중장년의 새로운 출발을 지원하며, 어르신의... ",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 +0900",
+      "category": "정책",
+      "source": "goodmorningcc.com"
+    },
+    {
+      "title": "서울경제진흥원 신임 대표에 이수연 서울시 경제실장",
+      "originallink": "https://www.mk.co.kr/article/12246865",
+      "link": "https://n.news.naver.com/mnews/article/009/0005785260?sid=101",
+      "description": "이 신임 대표는 민간기업과 공공 영역을 두루 거치며 AI 기반 창업 활성화 <b>정책</b>을 제안해온 <b>정책</b> 전문가다.... 특히, AI 기술의 발전으로 창업의 진입장벽이 낮아짐에 따라 <b>청년</b>과 예비창업자의 창업 기회를 넓히고, 소규모... ",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 +0900",
+      "category": "정책",
+      "source": "mk.co.kr"
+    },
+    {
+      "title": "[독자투고] 창업보육체계의 재편, 기업성장 중심의 <b>정책</b>혁신으로",
+      "originallink": "https://www.cctoday.co.kr/news/articleView.html?idxno=2243134",
+      "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2243134",
+      "description": "창업 저변의 양적 확대와 더불어 기업의 생존과 지속성장을 촉진하는 질적 <b>정책</b>혁신이 요구되는... 및 <b>청년</b>창업사관학교 사업화 컨설팅, 산학 공동연구·특허 공동개발·기술이전 등 창업 전주기에 걸친 교육·연구... ",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 +0900",
+      "category": "정책",
+      "source": "cctoday.co.kr"
+    },
+    {
+      "title": "[신년사] 엄소영 천안시의장 &quot;청렴·소통으로 신뢰받는 의회 구현&quot;",
+      "originallink": "https://www.goodmorningcc.com/news/articleView.html?idxno=458657",
+      "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458657",
+      "description": "올해는 현장에서 들은 시민의 목소리를 조례와 예산, <b>정책</b>에 반영하고 청렴과 원칙을 바탕으로 의회 운영의 투명성을 높일 계획이다. 특히 어르신과 아동, 장애인 등 사회적 약자의 복지 사각지대를 살피고 <b>청년</b>의 지역... ",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 +0900",
+      "category": "정책",
+      "source": "goodmorningcc.com"
+    },
+    {
+      "title": "[2027년 달라지는 충남] 출산지원금 최대 2000만원·지역화폐 할인 최대...",
+      "originallink": "http://www.sisanews24.co.kr/20252",
+      "link": "http://www.sisanews24.co.kr/20252",
+      "description": "감면 한도는 200만원이며, 40세 미만 <b>청년</b>은 최대 300만원까지 감면받을 수 있다. ◆ 기초<b>생활</b>보장·노인·장애인 <b>복지</b> 강화 각종 <b>복지</b>사업의 기준이 되는 기준 중위소득은 4인 가구 기준 월 649만 5000원에서... ",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 +0900",
+      "category": "생활",
+      "source": "sisanews24.co.kr"
+    },
+    {
+      "title": "이현욱은 성장하고 김강우는 개혁 나섰다…반환점 앞둔 ‘문무’",
+      "originallink": "https://www.sportsworldi.com/newsView/20261231509260",
+      "link": "https://m.entertain.naver.com/article/396/0000765251",
+      "description": "방황하던 <b>청년</b>이 여러 시련을 거치며 성장한 만큼, 앞으로 김법민이 보여줄 행보에도 관심이 모인다. 반면... 백성을 위해 전쟁을 피하고 당나라와 화친하려는 영류왕 고건무(조성하 분)의 <b>정책</b>에 반대했고, 결국 정변을... ",
+      "pubDate": "Thu, 31 Dec 2026 13:58:00 +0900",
+      "category": "정책",
+      "source": "sportsworldi.com"
+    },
+    {
+      "title": "‘서울대 10개 만들기’ 전북 공동대응 TF 출범…전북대 추가 선정 총력...",
+      "originallink": "https://www.jjan.kr/article/20261231500011",
+      "link": "https://www.jjan.kr/article/20261231500011",
+      "description": "도의회는 <b>정책</b>적 지원과 대외 협력을, 교육청은 고교-대학 연계 인재 양성과 교육계 참여 확산을 담당하며... 이번 TF 출범은 단순한 대학 공모 대응을 넘어 행정·의회·교육계·시민사회·<b>청년</b>층이 ‘원팀’으로 뭉친... ",
+      "pubDate": "Thu, 31 Dec 2026 13:58:00 +0900",
+      "category": "정책",
+      "source": "jjan.kr"
+    },
+    {
+      "title": "[신년사] 김학홍 문경시장, 2027년 '실행과 도약의 해' 선포… 미래 100년...",
+      "originallink": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510520",
+      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510520",
+      "description": "등 <b>생활</b>체육시설을 확충한다. 교육 분야에서는 장학금 확대와 학생 안심통학택시 운영으로 학부모의 시름을 덜고, <b>복지</b> 분야에서는 육아종합지원센터·어르신 건강밥상·행복1번지 커뮤니티센터 건립과 함께 주거대책... ",
+      "pubDate": "Thu, 31 Dec 2026 13:58:00 +0900",
+      "category": "생활",
+      "source": "enewstoday.co.kr"
+    },
+    {
+      "title": "대전연구원 주혜진 &quot;찾아오는 도시 대전…이제는 정착할 이유 만들어야...",
+      "originallink": "https://www.nocutnews.co.kr/news/6629674?utm_source=naver&utm_medium=article&utm_campaign=20261231135640",
+      "link": "https://n.news.naver.com/mnews/article/079/0004225663?sid=102",
+      "description": "◆ 주혜진: <b>청년</b>의 수도권 이동이 사실은 좀 굉장히 지속되고 있다, 오랜 현상이라고 생각이 돼요. 그러니까... 발전의 <b>정책</b>이 기관과 시설을 무조건 옮기는 데 좀 더 집중하는 것 같고, 사실 그 뒤에 어떻게 사는지, 문화... ",
+      "pubDate": "Thu, 31 Dec 2026 13:57:00 +0900",
       "category": "정책",
       "source": "nocutnews.co.kr"
     },
     {
-      "title": "지난해 고독사 4000명 넘어…70세 이상 17.3% 급증",
-      "originallink": "https://www.etnews.com/20261230000286",
-      "link": "https://n.news.naver.com/mnews/article/030/0003502315?sid=105",
-      "description": "고독사는 가족이나 친척 등 주변 사람과 단절된 채 사회적으로 고립된 상태에서 <b>생활</b>하던 사람이... <b>복지</b>부는 <b>청년</b>·중장년층의 1인 가구 증가세가 둔화한 데 비해 노인층에서는 높은 증가율이 이어진 영향으로... ",
-      "pubDate": "Wed, 30 Dec 2026 13:57:00 +0900",
-      "category": "생활",
-      "source": "etnews.com"
-    },
-    {
-      "title": "서천군, '기본사회국' 신설... 4국 20과 체제 조직개편·78명 승진 인사...",
-      "originallink": "https://www.newsworker.co.kr/news/articleView.html?idxno=522509",
-      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522509",
-      "description": "특히 신설된 농촌기본사회과는 내년부터 본격 시행하는 농어촌 기본소득 시범사업을 중심으로 햇빛소득과 사회연대경제, 농촌공동체 활성화, <b>청년</b> 일자리 등 관련 <b>정책</b>을 연계해 지속 가능한 지역순환경제 기반을... ",
-      "pubDate": "Wed, 30 Dec 2026 13:56:00 +0900",
+      "title": "<b>청년</b> 두배 적금·아동기본수당 등…충북도, 새해 52개 시책 발표",
+      "originallink": "https://www.khan.co.kr/article/202612311357001",
+      "link": "https://n.news.naver.com/mnews/article/032/0003492451?sid=101",
+      "description": "충북도가 내년 도내 미혼 <b>청년</b>들을 위한 ‘두배 적금’을 출시하고, 출생아 대상 ‘아동기본수당’과... 충북도 관계자는 “민선 9기 도정의 변화가 도민 일상의 실질적 혜택으로 이어지도록 민생·현장 중심 <b>정책</b>을... ",
+      "pubDate": "Thu, 31 Dec 2026 13:57:00 +0900",
       "category": "정책",
-      "source": "newsworker.co.kr"
+      "source": "khan.co.kr"
     },
     {
-      "title": "“사회적 처방으로 진화하는 산림치유 서비스 제공”",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261230/135289985/1",
-      "link": "https://n.news.naver.com/mnews/article/020/0003773482?sid=102",
-      "description": "실<b>생활</b>에 밀접한 산림 서비스 기반을 확장해 나갈 때”라고 했다. 진흥원은 전국 22개 산림<b>복지</b>시설을... 앞으로 주거 취약 <b>청년</b>과 치매 예방이 필요한 어르신 등으로 지원 대상을 넓힐 계획이다. 보건 의료기관과 협력하고... ",
-      "pubDate": "Wed, 30 Dec 2026 13:56:00 +0900",
-      "category": "생활",
-      "source": "donga.com"
-    },
-    {
-      "title": "삼표그룹 정인욱학술장학재단, 가정 밖 <b>청년</b>·느린학습자·고립 <b>청년</b> 돕...",
-      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=143505",
-      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143505",
-      "description": "삼표그룹 정인욱학술장학재단이 가정 밖 <b>청년</b>과 느린학습자, 고립 위험 <b>청년</b> 등 기존 <b>복지</b>제도의 지원을 받기 어려운 미래세대의 <b>생활</b> 자립을 돕는 맞춤형 지원사업에 나섰다. <b>청년</b>의 자립은 경제적 독립뿐 아니라... ",
-      "pubDate": "Wed, 30 Dec 2026 13:56:00 +0900",
-      "category": "생활",
-      "source": "e-science.co.kr"
-    },
-    {
-      "title": "송형곤 의장 &quot;2027년, 전남광주 하나 되길 잘했다고 느끼는 해로&quot;",
-      "originallink": "https://www.nocutnews.co.kr/news/6629070?utm_source=naver&utm_medium=article&utm_campaign=20261230135428",
-      "link": "https://n.news.naver.com/mnews/article/079/0004225260?sid=102",
-      "description": "미래산업의 성장이 <b>청년</b> 일자리 창출과 지역경제 활성화로 이어질 수 있게 국회, 정부, 관계기관과 협력도... 지방의회법 제정으로 의회 조직과 예산의 자율성을 확보하고 의원 1명당 <b>정책</b>지원관 1명을 배치할 수 있는... ",
-      "pubDate": "Wed, 30 Dec 2026 13:55:00 +0900",
-      "category": "정책",
-      "source": "nocutnews.co.kr"
-    },
-    {
-      "title": "[신년사] 김희수 경북도의장 &quot;지역경제 회복·민생 안정 최우선&quot;",
-      "originallink": "https://www.news1.kr/local/daegu-gyeongbuk/6403100",
-      "link": "https://n.news.naver.com/mnews/article/421/0009372642?sid=102",
-      "description": "<b>복지</b> 사각지대 해소와 안전한 <b>생활</b>환경 조성, <b>청년</b> 일자리 창출, 정주 여건 개선을 위한 제도적·재정적 지원도 강화할 계획이다. 대구·경북 행정통합과 신공항 건설, 수도권 공공기관 2차 이전을 위해 집행부와 긴밀히... ",
-      "pubDate": "Wed, 30 Dec 2026 13:55:00 +0900",
-      "category": "생활",
-      "source": "news1.kr"
-    },
-    {
-      "title": "전남광주통합특별시, 새해 달라진 제도·시책 137건 발표",
-      "originallink": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1327435",
-      "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1327435",
-      "description": "경제·일자리 분야에서는 <b>생활</b>임금을 시간당 1만 3천440원으로, 노란우산공제 가입장려금을 월 3만 원으로... <b>청년</b>·여성·가족 분야에서는 손자녀가족 돌봄수당을 월 30만 원으로 상향 일원화한다. 연중 급식 지원대상... ",
-      "pubDate": "Wed, 30 Dec 2026 13:54:00 +0900",
-      "category": "생활",
-      "source": "jeonmae.co.kr"
-    },
-    {
-      "title": "100여 차례 나눔, 저마다 다른 방식으로···IPARK현대산업개발 사회공...",
-      "originallink": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262887",
-      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262887",
-      "description": "보수하고 <b>생활</b>환경을 개선하는 사업이다. 창호 교체와 단열 보강, 내부 시설 수리 등을 통해 주거... 심포니희망드림빌더,<b>청년</b>취업,심포니작은도서관,아이파크사회봉사단,사랑의쌀,보건<b>복지</b>부,한국사회<b>복지</b>협의회... ",
-      "pubDate": "Wed, 30 Dec 2026 13:54:00 +0900",
-      "category": "생활",
-      "source": "womaneconomy.co.kr"
-    },
-    {
-      "title": "2030년까지 고용률 72% 목표…진천군 내년 일자리대책 종합계획",
-      "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2324044",
-      "link": "https://n.news.naver.com/mnews/article/656/0000197013?sid=102",
-      "description": "군은 향후 4년간 지역 고용<b>정책</b>의 방향을 담은 '민선 9기 일자리대책 종합계획'을 수립하고 군민에게... 0%로 취업자 수 6만1000명을 목표로 설정해 제조업 편중, 거주지와 일터의 불일치, <b>청년</b>층 이탈 등 지역 노동시장의... ",
-      "pubDate": "Wed, 30 Dec 2026 13:53:00 +0900",
-      "category": "정책",
-      "source": "daejonilbo.com"
-    },
-    {
-      "title": "[AI 시대, TK의 길을 묻다] 박성민 대구시 <b>청년</b>특보 &quot;<b>청년</b>이 체감할 수 ...",
-      "originallink": "https://www.imaeil.com/page/view/2026122714535463162",
-      "link": "https://n.news.naver.com/mnews/article/088/0001048619?sid=101",
-      "description": "&quot;인공지능(AI)이 모든 걸 바꾸고 있고, 이는 새로운 기회가 될 수 있습니다.&quot; 박성민 대구시 청년특보는 AI 대전환에 걸맞은 <b>청년 정책</b>을 펼치겠다는 뜻을 밝혔다. 지역 산업의 AI 전환(AX)에 발맞춰 청년들에게 새로운 성장의... ",
-      "pubDate": "Wed, 30 Dec 2026 13:53:00 +0900",
-      "category": "정책",
-      "source": "imaeil.com"
-    },
-    {
-      "title": "주낙영 경주시장, 새해 화두 '군양도해'…글로벌 경주 도약",
-      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100978",
-      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100978",
-      "description": "분야별 <b>정책</b>을 추진한다. 관광 분야에서는 신라왕경 14개 핵심유적과 경주읍성 성벽 복원·정비, 문무대왕릉... 지분적립형 분양주택제와 <b>청년</b> 행복타운 공공임대주택, <b>청년</b> 자기개발비 지원 등을 통해 <b>청년</b>층의 지역... ",
-      "pubDate": "Wed, 30 Dec 2026 13:52:00 +0900",
-      "category": "정책",
-      "source": "shinailbo.co.kr"
-    },
-    {
-      "title": "화성시, 도심 빈 땅에서 주거 해법 찾는다…1만 세대 공급 구상",
-      "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7201250",
-      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201250",
-      "description": "확대 <b>정책</b>에 대응한다. 외곽지역 개발을 통한 도시의 물리적 확장보다 기존 생활권 내부의 공간 활용도를... 시는 이러한 인구 특성을 고려해 <b>청년</b>층에 적합한 주택과 신혼부부를 위한 특별공급 비중을 확대할 계획이다.... ",
-      "pubDate": "Wed, 30 Dec 2026 13:52:00 +0900",
-      "category": "정책",
-      "source": "weekly.hankooki.com"
-    },
-    {
-      "title": "[AI 시대, TK의 길을 묻다] ⑦ 대구에서 찾은 변화의 시작…AI 인재가 모...",
-      "originallink": "https://www.imaeil.com/page/view/2026122714535666044",
-      "link": "https://n.news.naver.com/mnews/article/088/0001048616?sid=101",
-      "description": "양질의 <b>일자리</b>를 확대할 것으로 기대된다. 미래 인재를 육성하기 위한 논의도 구체화하고 있다. 추경호... 반도체 직무교육을 이수한 <b>청년</b>들의 지역 소부장 기업 <b>취업</b>을 연계하고 고졸 <b>청년</b>들도 참여할 수 있는 SK의 AI... ",
-      "pubDate": "Wed, 30 Dec 2026 13:52:00 +0900",
-      "category": "일자리",
-      "source": "imaeil.com"
-    },
-    {
-      "title": "합천군, 미래 성장사업 전담조직 띄운다…조직개편",
-      "originallink": "https://pk.newdaily.co.kr/site/data/html/2026/12/30/2026123050178.html",
-      "link": "https://pk.newdaily.co.kr/site/data/html/2026/12/30/2026123050178.html",
-      "description": "기존 미래성장활력과를 확대·개편해 설치하는 미래전략추진단은 남부내륙철도 합천역 개통에 대비한 역세권 개발을 비롯해 농촌협약, 농촌개발, 인구 및 <b>청년정책</b> 등을 전담한다. 특히 두무산 양수발전소 건설을... ",
-      "pubDate": "Wed, 30 Dec 2026 13:50:00 +0900",
-      "category": "정책",
-      "source": "pk.newdaily.co.kr"
-    },
-    {
-      "title": "조상호 세종시장 “2027년 시민 삶 바꾸는 실행의 해 만들겠다”",
-      "originallink": "http://www.inews24.com/view/9993536",
-      "link": "https://n.news.naver.com/mnews/article/031/0001088246?sid=102",
-      "description": "문화콘텐츠 산업 육성과 <b>청년</b> 일자리 확대 방안도 덧붙였다. 조 시장은 “디지털미디어단지와 콘텐츠기업... 조 시장은 “내년 4월 시민청을 출범시켜 시민이 의제를 내고 토론과 숙의를 거쳐 <b>정책</b>을 함께 만드는... ",
-      "pubDate": "Wed, 30 Dec 2026 13:50:00 +0900",
-      "category": "정책",
-      "source": "inews24.com"
-    },
-    {
-      "title": "[신년사] 오세현 아산시장, 삼성 113조원 투자 기회... 지역기업·일자리...",
-      "originallink": "https://www.newsworker.co.kr/news/articleView.html?idxno=522506",
-      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522506",
-      "description": "시는 이러한 효과가 지역 소재·부품·장비 기업과 <b>청년</b> 고용, 골목상권으로 확산하도록 산업 <b>정책</b>과 민생경제 <b>정책</b>을 연계할 방침이다. 경기침체와 고물가 대응을 위해서는 민선 7기부터 이어온 아산페이를 임기 내... ",
-      "pubDate": "Wed, 30 Dec 2026 13:50:00 +0900",
-      "category": "정책",
-      "source": "newsworker.co.kr"
-    },
-    {
-      "title": "포천시, 지방자치단체 생산성대상 생산성지수 측정서 최우수기관 선정",
-      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2036851",
-      "link": "https://www.m-i.kr/news/articleView.html?idxno=2036851",
-      "description": "보육·<b>복지</b>·고용 등 시민 <b>생활</b>과 밀접한 지표에서 우수한 평가를 받았다. 돌봄·<b>복지</b> 분야에서는 영유아 인구... 사회<b>복지</b>시설 수가 모두 최고 등급을 받았다. <b>청년</b>고용 증가율과 인플루엔자 예방접종률 역시 최고 등급을... ",
-      "pubDate": "Wed, 30 Dec 2026 13:50:00 +0900",
-      "category": "생활",
-      "source": "m-i.kr"
-    },
-    {
-      "title": "[인사] 홍성군",
-      "originallink": "http://www.dtnews24.com/news/articleView.html?idxno=819111",
-      "link": "http://www.dtnews24.com/news/articleView.html?idxno=819111",
-      "description": "이양의 △경제<b>정책</b>과 <b>청년</b>산업육성팀장 강은미 △경제<b>정책</b>과 에너지팀장 한봉희 △기업지원과 기업지원<b>정책</b>팀장 이일희 △기업지원과 기업투자유치팀장 이철식 △농업<b>정책</b>과 농정팀장 김성현 △산림녹지과... ",
-      "pubDate": "Wed, 30 Dec 2026 13:48:00 +0900",
-      "category": "정책",
-      "source": "dtnews24.com"
-    },
-    {
-      "title": "[오늘여의도] “집회 참여 조사 왜 하나?”",
-      "originallink": "https://www.kyeongin.com/article/1777966",
-      "link": "https://www.kyeongin.com/article/1777966",
-      "description": "이전 <b>정책</b>이 형평성을 잃었다고 비판. 최수진 원내수석대변인은 한국은행의 세종 이전은 강행하면서 부산... 당 지도부는 공석인 최고위원 자리를 <b>청년</b> 몫으로 선출하는 방안을 검토. 12:30 소추단 “曺 측, 묵비권 수준”... ",
-      "pubDate": "Wed, 30 Dec 2026 13:48:00 +0900",
-      "category": "정책",
-      "source": "kyeongin.com"
-    },
-    {
-      "title": "박동식 사천시장 &quot;우주항공산업 성장과 시민의 일상이 함께하는 사천 만...",
-      "originallink": "https://www.kukinews.com/article/view/kuk202612300095?mtm_campaign=naver",
-      "link": "https://www.kukinews.com/article/view/kuk202612300095?mtm_campaign=naver",
-      "description": "안정 <b>정책</b>을 꼽았다. 그는 &quot;올해 사천의 미래 성장 기반을 다지는 일과 시민의 생활을 개선하는 일을 함께... 관내 여행경비의 50%, <b>청년</b>은 최대 70%를 모바일 사천사랑상품권으로 돌려주는 방식이다. 이와 함께 신수항 CLEAN... ",
-      "pubDate": "Wed, 30 Dec 2026 13:48:00 +0900",
-      "category": "정책",
-      "source": "kukinews.com"
-    },
-    {
-      "title": "[신년사] 송병준 벤처기업협회 회장",
-      "originallink": "https://www.newsworks.co.kr/news/articleView.html?idxno=908600",
-      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908600",
-      "description": "위한 <b>정책</b>적 기반도 마련됐습니다. 협회 역시 회원사 2만 개 시대를 열며 벤처기업을 대표하는 경제단체로서... 새로운 시장을 개척하려는 <b>청년</b> 창업가와 벤처·스타트업의 도전이 진입규제와 기득권의 벽에 부딪혀... ",
-      "pubDate": "Wed, 30 Dec 2026 13:48:00 +0900",
+      "title": "[신년사] 강호동 농협중앙회장",
+      "originallink": "https://www.newsworks.co.kr/news/articleView.html?idxno=908767",
+      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908767",
+      "description": "<b>청년</b>농업인이 농촌에 자리 잡도록 교육부터 금융·영농·판로까지 종합적으로 지원하고, K-푸드 열풍에 발맞춰 농식품 수출길도 넓혀가야 하겠습니다. 아무리 좋은 <b>정책</b>과 많은 예산을 지원하더라도 그 결실이 농업인 손에... ",
+      "pubDate": "Thu, 31 Dec 2026 13:56:00 +0900",
       "category": "정책",
       "source": "newsworks.co.kr"
     },
     {
-      "title": "대학 교육과 물류 현장 잇는다…쿠팡풀필먼트서비스, <b>청년</b> 인재 육성 확...",
-      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=143501",
-      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143501",
-      "description": "이 같은 산학협력 모델은 <b>청년</b>층의 <b>취업</b> 기회 확대와 지역 인력 수급 문제를 함께 고려했다는 점에서 의미가 있다. 대구·경북권 대학 및 특성화고와 연계해 지역 <b>청년</b>들이 거주 지역에서 <b>일자리</b>를 찾고 장기적인 경력을... ",
-      "pubDate": "Wed, 30 Dec 2026 13:48:00 +0900",
-      "category": "일자리",
-      "source": "e-science.co.kr"
+      "title": "임실군, 새해 군민 1인당 연 180만원 기본소득 지급…농업·관광 육성",
+      "originallink": "https://www.thepowernews.co.kr/view.php?ud=2026123111413988643dfcd109a8_7",
+      "link": "https://www.thepowernews.co.kr/view.php?ud=2026123111413988643dfcd109a8_7",
+      "description": "31일 임실군에 따르면 한득수 군수는 민선 9기 출범 이후 추진한 주요 <b>정책</b>을 점검하고 내년도 군정 운영의... 내년은 1967년 지정환 신부와 지역 <b>청년</b>들이 국내 최초의 치즈공장을 세워 임실치즈 생산을 시작한 지 60년이... ",
+      "pubDate": "Thu, 31 Dec 2026 13:56:00 +0900",
+      "category": "정책",
+      "source": "thepowernews.co.kr"
     },
     {
-      "title": "쿠팡풀필먼트서비스, 일학습병행과정 예비 신입 130여 명 대상 1박 2일 ...",
-      "originallink": "https://www.globalepic.co.kr/view.php?ud=2026123013451850894ee4ea3d05_29",
-      "link": "https://www.globalepic.co.kr/view.php?ud=2026123013451850894ee4ea3d05_29",
-      "description": "고졸 <b>취업</b>자가 흔히 겪는 학력의 한계, 초기 경력 단절, 군 복무 뒤 복귀에 대한 불안을 학위 취득, 조기... 대경권 대학과 고교와 협력해 수도권에 몰린 <b>일자리</b> 구조를 줄이고, 지역 <b>청년</b> <b>일자리</b>의 미스매치를 완화하는... ",
-      "pubDate": "Wed, 30 Dec 2026 13:48:00 +0900",
-      "category": "일자리",
-      "source": "globalepic.co.kr"
-    },
-    {
-      "title": "구미, 산업 키우고 교통 넓히고…도시의 지도가 바뀐다",
-      "originallink": "https://www.kbmaeil.com/article/20261230500294",
-      "link": "https://www.kbmaeil.com/article/20261230500294",
-      "description": "문화관광, <b>복지</b> 등 시민 <b>생활</b> 전반의 변화를 이끌고 있다. 삼성의 19조원 투자계획 발표와 로봇... <b>청년</b> 복합문화공간 구미영스퀘어는 누적 방문객 2만5000명을 넘어섰고, 경북 최초 여성커뮤니티센터도 문을 열었다.... ",
-      "pubDate": "Wed, 30 Dec 2026 13:48:00 +0900",
+      "title": "사랑의열매 '희망2027나눔캠페인'에 기업·정부·방송인 온정 이어져",
+      "originallink": "https://www.newscj.com/news/articleView.html?idxno=3462360",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3462360",
+      "description": "사랑의열매 사회<b>복지</b>공동모금회는 스페이스랩스와 트렌더스, 재정경제부, 배우 김민이... 자립준비<b>청년</b>의 자산관리를 돕는 교육 프로그램도 추진할 계획이다. 재정경제부도 이형일 부총리 겸 장관이 지난 30일 서울... ",
+      "pubDate": "Thu, 31 Dec 2026 13:56:00 +0900",
       "category": "생활",
-      "source": "kbmaeil.com"
+      "source": "newscj.com"
     },
     {
-      "title": "1인 가구 6만 넘은 안양… 시의회, 중장년 고립·은둔 지원 점검",
-      "originallink": "http://www.inews24.com/view/9993199",
-      "link": "https://n.news.naver.com/mnews/article/031/0001088240?sid=102",
-      "description": "<b>청년</b>과 노인 중심의 기존 복지<b>정책</b>에서 상대적으로 소외되기 쉬운 중장년층의 사회적 관계 회복과 위기가구 발굴이 지역 가족복지의 과제로 떠오른 배경이다. 정부 가족<b>정책</b>도 개편된다. 성평등가족부는 2027년부터... ",
-      "pubDate": "Wed, 30 Dec 2026 13:47:00 +0900",
-      "category": "정책",
-      "source": "inews24.com"
-    },
-    {
-      "title": "전주시, 2027년 <b>청년정책</b> 확대 나선다",
-      "originallink": "http://www.jeollailbo.com/news/articleView.html?idxno=821301",
-      "link": "http://www.jeollailbo.com/news/articleView.html?idxno=821301",
-      "description": "육문주 전주시 <b>청년</b>활력과장은 &quot;2027년에는 <b>청년</b>문화패스 도입과 자기개발비 및 월세 지원 확대 등을 통해 <b>청년</b>들이 일상에서 체감할 수 있는 <b>정책</b>을 강화하고, 안정적으로 성장하며 지역에 정착할 수 있는 환경을... ",
-      "pubDate": "Wed, 30 Dec 2026 13:46:00 +0900",
-      "category": "정책",
-      "source": "jeollailbo.com"
-    },
-    {
-      "title": "쿠팡풀필먼트서비스, 예비 신입 130여 명 합숙 교육…물류 인재 육성",
-      "originallink": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134775",
-      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134775",
-      "description": "이번 캠프는 고졸 <b>청년</b>의 물류 현장 적응력을 높이고 <b>취업</b>과 학위 취득을 연계해 지역 산업계의 인력 수급... CFS는 대구·경북권 대학 및 고교와의 협력을 통해 <b>청년</b> <b>일자리</b>의 수도권 편중과 지역 내 <b>일자리</b> 미스매치를... ",
-      "pubDate": "Wed, 30 Dec 2026 13:46:00 +0900",
-      "category": "일자리",
-      "source": "dailysmart.co.kr"
-    },
-    {
-      "title": "IPARK현대산업개발, 창립 50주년 맞아 사회공헌 확대… 지역사회 상생 강...",
-      "originallink": "http://www.biztribune.co.kr/news/articleView.html?idxno=365320",
-      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365320",
-      "description": "취약계층 주거환경 개선부터 아동 교육·돌봄 지원, <b>청년</b> 자립 지원, 장애인 예술인 후원까지 사회공헌... 이를 통해 전국 각지에 쌀 25톤과 김치 5톤을 전달하며 취약계층의 <b>생활</b> 안정을 지원했다. 서울시... ",
-      "pubDate": "Wed, 30 Dec 2026 13:46:00 +0900",
+      "title": "유명현 산청군수 &quot;2027년, 군민 삶 변화 체감하는 원년&quot;",
+      "originallink": "http://www.newsprime.co.kr/news/article.html?no=761453",
+      "link": "http://www.newsprime.co.kr/news/article.html?no=761453",
+      "description": "우선 사람이 돌아오고 <b>청년</b>과 아이들이 머무는 정주여건 조성에 집중한다. 정부 시범사업으로 최종 선정된... <b>복지</b>부문는 '7대 효자공약'을 중심으로 병원·약국 동행 돌봄택시, 돌봄로봇을 활용한 치매안심 통합관리... ",
+      "pubDate": "Thu, 31 Dec 2026 13:56:00 +0900",
       "category": "생활",
-      "source": "biztribune.co.kr"
+      "source": "newsprime.co.kr"
     },
     {
-      "title": "화성특례시 2028년까지 1만여 세대 공동주택 건립 프로젝트 추진",
-      "originallink": "https://www.kyeonggi.com/article/20261230580179",
-      "link": "https://n.news.naver.com/mnews/article/666/0000138806?sid=102",
-      "description": "아울러 이번 공공주택 공급계획에서는 신혼부부 특별공급과 <b>청년</b>층 맞춤형 공급 물량을 대폭 확대할 방침이다. 정명근 시장은 “정부의 주거안정 <b>정책</b>에 발맞춰 주택공급을 추진하겠다”라며 “시민들과 소통하는... ",
-      "pubDate": "Wed, 30 Dec 2026 13:45:00 +0900",
+      "title": "[인사] 경기도",
+      "originallink": "https://www.kpinews.kr/newsView/1065588223012884",
+      "link": "https://www.kpinews.kr/newsView/1065588223012884",
+      "description": "김백식 △ <b>청년정책</b>과장 설종진 △ 청소년과장 이지현 △ 조세정의과장 서기천 △ 기획행정과장 김효환 △ 평화협력과장 전철 △ 규제행정과장 권정현 △ 군협력과장 서관호 △ 비상기획과장 김연섭 △ 문화정책유산과장... ",
+      "pubDate": "Thu, 31 Dec 2026 13:55:00 +0900",
       "category": "정책",
-      "source": "kyeonggi.com"
+      "source": "kpinews.kr"
     },
     {
-      "title": "<b>청년</b> 중심 오케스트라 내년 나란히…KNCO·예당 차이는",
-      "originallink": "https://www.newsis.com/view/NISX20261230_0003929282",
-      "link": "https://n.news.naver.com/mnews/article/003/0014414990?sid=103",
-      "description": "예술의전당 오케스트라에는 공연장 전속단체의 역할을 강화하려는 <b>정책</b>적 목적도 담겼다. 해외 공연장의 전속단체 운영 사례를 참고해 <b>청년</b> 연주자 중심의 단체부터 출범시키고, 사업 성과를 확인한 뒤 정식 단원제... ",
-      "pubDate": "Wed, 30 Dec 2026 13:45:00 +0900",
+      "title": "전주시, 올해 주거복지에 500억원 투입…취약계층 3만8000여가구 지원",
+      "originallink": "https://www.thepowernews.co.kr/view.php?ud=2026123111324325923dfcd109a8_7",
+      "link": "https://www.thepowernews.co.kr/view.php?ud=2026123111324325923dfcd109a8_7",
+      "description": "별도의 지원 요건을 충족한 무주택 <b>청년</b>과 신혼부부에게는 전세자금 대출이자를 연간 최대 150만원까지... 장재영 전주시 건설안전국장은 “그동안 추진해 온 주거복지 <b>정책</b>은 개별 사업을 넘어 통합적 주거안전망을... ",
+      "pubDate": "Thu, 31 Dec 2026 13:54:00 +0900",
       "category": "정책",
+      "source": "thepowernews.co.kr"
+    },
+    {
+      "title": "이천농업생명대학, 새내기 농부 100명 찾는다",
+      "originallink": "http://www.breaknews.com/1265909",
+      "link": "http://www.breaknews.com/1265909",
+      "description": "이하 <b>청년</b>농업인으로 대상이 한정되며 <b>생활</b>농업과는 이천시 귀농·귀촌... 희망자는 이천시청 누리집이나 농업기술센터, 읍·면·동 행정<b>복지</b>센터에서 지원서를... ",
+      "pubDate": "Thu, 31 Dec 2026 13:54:00 +0900",
+      "category": "생활",
+      "source": "breaknews.com"
+    },
+    {
+      "title": "익산시, 내년 달라지는 법령·제도 발표…&quot;시민 <b>생활</b> 지원 확대&quot;",
+      "originallink": "https://www.newsis.com/view/NISX20261231_0003931282",
+      "link": "https://n.news.naver.com/mnews/article/003/0014417396?sid=102",
+      "description": "행정 인턴은 1년 이상 거주한 18~39세 <b>청년</b> 전체로 넓히며, 3월부터 어린이·청소년 100원 버스는 일반... 시 관계자는 &quot;시민의 <b>생활</b>비 부담을 덜고 <b>복지</b>·안전망을 두텁게 하는 데 초점을 맞췄다&quot;며 &quot;혜택을 놓치지... ",
+      "pubDate": "Thu, 31 Dec 2026 13:54:00 +0900",
+      "category": "생활",
       "source": "newsis.com"
     },
     {
-      "title": "안성시, 올해 대외평가 41건 수상…시정 전 분야 행정역량 입증",
-      "originallink": "https://gg.newdaily.co.kr/site/data/html/2026/12/30/2026123050168.html",
-      "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/30/2026123050168.html",
-      "description": "주요 <b>정책</b> 추진 성과를 인정받았다. 안성시의 올해 수상 실적은 △대상 4건 △최우수상(A등급 포함) 10건... 치매 우수 지자체(A등급)와 통합돌봄 우수사례로 보건복지부 장관상을 받았으며, 치매관리사업과 <b>청년</b>공간... ",
-      "pubDate": "Wed, 30 Dec 2026 13:44:00 +0900",
-      "category": "정책",
-      "source": "gg.newdaily.co.kr"
-    },
-    {
-      "title": "세종 <b>청년</b>, 국제무대서 지방외교 경험 쌓는다",
-      "originallink": "https://www.inews365.com/news/article.html?no=950062",
-      "link": "https://www.inews365.com/news/article.html?no=950062",
-      "description": "이들이 작성한 연구보고서는 향후 지방<b>정책</b> 수립과 국제협력 사업 발굴을 위한 기초자료로 활용될 예정이다. 파견 <b>청년</b>에게는 체재비와 왕복 항공료, 의료지원비, 여행자 보험료, 비자 발급비, 예방접종비 등이... ",
-      "pubDate": "Wed, 30 Dec 2026 13:44:00 +0900",
-      "category": "정책",
-      "source": "inews365.com"
-    },
-    {
-      "title": "대법원장 탄핵 공방 격화...“공감 확산될 것” vs “반대 물결 거세”",
-      "originallink": "https://www.m-economynews.com/news/article.html?no=74958",
-      "link": "https://www.m-economynews.com/news/article.html?no=74958",
-      "description": "특히 공공기관과 지방공기업의 <b>청년</b> 의무고용 제도가 연장된 것과 관련해 “<b>청년</b> <b>일자리</b>를 늘리는 데는 더... 장 대표는 “<b>취업</b> 때문에, 알바 때문에, 공부 때문에 힘든 우리 대학생들이 왜 광장으로 길거리로 나와야... ",
-      "pubDate": "Wed, 30 Dec 2026 13:44:00 +0900",
-      "category": "일자리",
-      "source": "m-economynews.com"
-    },
-    {
-      "title": "정인욱학술장학재단, <b>복지</b>기관 3곳 미래세대 지원",
-      "originallink": "https://www.bizwork.co.kr/news/articleView.html?idxno=422274",
-      "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=422274",
-      "description": "남양주시 사회<b>복지</b>관 서부희망케어센터는 지원 기준의 경계에 놓인 14~19세 느린학습자의 <b>생활</b>기술 실천을 돕는다. 상동종합사회<b>복지</b>관은 '모여봐요! 우리의 숲'으로 만 19~39세 고립 위험 <b>청년</b>의 마음과 관계 회복을... ",
-      "pubDate": "Wed, 30 Dec 2026 13:44:00 +0900",
+      "title": "이충우 시장, 특화주택 공모 선정 결실",
+      "originallink": "http://www.breaknews.com/1265907",
+      "link": "http://www.breaknews.com/1265907",
+      "description": "고령자 <b>복지</b>주택에는 노인<b>복지</b>관과 건강<b>생활</b>지원센터가 함께 들어서 주거와 <b>복지</b>, 건강관리를 한곳에서 누릴 수 있고, <b>청년</b> 특화 주택은 커뮤니티 공간 등 <b>청년</b>... ",
+      "pubDate": "Thu, 31 Dec 2026 13:54:00 +0900",
       "category": "생활",
-      "source": "bizwork.co.kr"
+      "source": "breaknews.com"
     },
     {
-      "title": "태백·정선 노인<b>일자리</b> 6836명…<b>청년</b>고용 과제",
-      "originallink": "https://www.newsis.com/view/NISX20261230_0003929273",
-      "link": "https://n.news.naver.com/mnews/article/003/0014414975?sid=102",
-      "description": "태백시는 올해 동계 <b>청년</b> 행정체험단을 90명 규모로 운영한 데 이어 지역 <b>청년</b>들의 민간기업 <b>취업</b>과 정착을 지원하는 태백주도형 <b>청년</b><b>일자리</b>사업을 추진하고 있다. 내년도 <b>청년</b> 고용 지원 대상을 20명 규모로... ",
-      "pubDate": "Wed, 30 Dec 2026 13:42:00 +0900",
-      "category": "일자리",
-      "source": "newsis.com"
+      "title": "[신년사] 김제선 대전 중구청장 “2027년, ‘주민주권·인보상조’로 따...",
+      "originallink": "https://www.pressian.com/pages/articles/2026123112224119337?utm_source=naver&utm_medium=search",
+      "link": "https://n.news.naver.com/mnews/article/002/0002472850?sid=102",
+      "description": "주민 참여형 예산·<b>정책</b> 확대, 어르신·아이·약자 아우르는 돌봄 강화 김제선 대전 중구청장이 2027년 정미년... 이를 통해 어르신·아이·<b>청년</b>·사회적 약자 누구도 소외되지 않는 촘촘한 돌봄 공동체를 구축한다. 김... ",
+      "pubDate": "Thu, 31 Dec 2026 13:52:00 +0900",
+      "category": "정책",
+      "source": "pressian.com"
     },
     {
-      "title": "[진정자의 대한민국은 민초의 나라다 ⑩ | 진리·정의·자유] 대통령이...",
-      "originallink": "https://www.ajunews.com/view/20261230133101982",
-      "link": "https://www.ajunews.com/view/20261230133101982",
-      "description": "대법원장 탄핵에 찬성하는 <b>청년</b>과 반대하는 <b>청년</b>, <b>취업</b>과 주거 문제로 고통받는 <b>청년</b>, 대학에 진학하지 않고... AI가 창출하는 경제적 성취가 일부 기업과 자본 소유자에게만 집중되고 수많은 국민이 <b>일자리</b>와 소득, 미래에... ",
-      "pubDate": "Wed, 30 Dec 2026 13:42:00 +0900",
-      "category": "일자리",
-      "source": "ajunews.com"
+      "title": "[신년사] 전문학 대전 서구청장 “2027년, 구민 일상에서 체감하는 성과...",
+      "originallink": "https://www.pressian.com/pages/articles/2026123112154306223?utm_source=naver&utm_medium=search",
+      "link": "https://n.news.naver.com/mnews/article/002/0002472849?sid=102",
+      "description": "전 구청장은 신년사를 통해 “2027년은 주요 <b>정책</b>과 약속사업을 본격 추진해 구민이 일상에서 체감하는... 또 지역기업 연계 일자리와 ‘베테랑 주식회사’ 설립, <b>청년</b> 창업 통합지원 거점과 맞춤형 주거지원·<b>청년</b>주택... ",
+      "pubDate": "Thu, 31 Dec 2026 13:52:00 +0900",
+      "category": "정책",
+      "source": "pressian.com"
     },
     {
-      "title": "[칼럼] 공공기관 이전, 지역 <b>청년</b>의 <b>일자리</b>로 답해야 한다.",
-      "originallink": "https://www.hg-times.com/news/articleView.html?idxno=308276",
-      "link": "https://www.hg-times.com/news/articleView.html?idxno=308276",
-      "description": "학생들의 <b>취업</b> 기회도 넓어질 수 있다. 충남으로 이전할 한국환경산업기술원은 지역 산업의 친환경 전환과 연계할 수 있다. 공공기관의 업무가 지역 기업의 성장으로 이어지면 <b>청년</b>이 선택할 수 있는 <b>일자리</b>도 다양해질... ",
-      "pubDate": "Wed, 30 Dec 2026 13:42:00 +0900",
-      "category": "일자리",
-      "source": "hg-times.com"
+      "title": "[신년사] 주금공 김경환 사장 &quot;<b>청년</b> 주거금융 지원 확대 및 정비사업 보...",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=2026123111025537929817d053b9_12",
+      "link": "https://www.lawissue.co.kr/view.php?ud=2026123111025537929817d053b9_12",
+      "description": "13대책의 <b>정책</b>과제 이행이라는 새로운 기회와 도전에 직면해 있습니다. 공사의 역할에 대한 관심과 기대가 그 어느 때보다 높아진 지금, 그간 축적해 온 우리의 역량을 실질적인 성과로 입증해야 할 때입니다. <b>청년</b>미래... ",
+      "pubDate": "Thu, 31 Dec 2026 13:52:00 +0900",
+      "category": "정책",
+      "source": "lawissue.co.kr"
     },
     {
-      "title": "박종원 담양군수, 첨단산업·기본소득으로 담양의 새 시대 연다",
-      "originallink": "https://www.nocutnews.co.kr/news/6629055?utm_source=naver&utm_medium=article&utm_campaign=20261230134128",
-      "link": "https://n.news.naver.com/mnews/article/079/0004225254?sid=102",
-      "description": "소득과 <b>청년</b>의 일자리로 잇겠다는 군정 구상을 밝혔다. 박 군수는 인구감소와 지역소멸의 위기, 급변하는... 다가가겠다&quot;며 <b>생활</b>밀착형 <b>복지</b>서비스 강화를 약속했다. 올해부터 담양형 <b>생활</b> 지원 서비스 '언능오쇼'를 본격... ",
-      "pubDate": "Wed, 30 Dec 2026 13:42:00 +0900",
+      "title": "안양시, 일년간 땀흘린 공모사업 노력 '122건' 선정으로 결실",
+      "originallink": "https://news.ifm.kr/news/articleView.html?idxno=488864",
+      "link": "https://news.ifm.kr/news/articleView.html?idxno=488864",
+      "description": "이밖에 고용노동부로부터 경계선지능<b>청년</b>지원사업에 1200만원, 국가보훈부로부터 '속보 동네방네... 최대호 안양시장은 &quot;한 해 동안 다수의 공모사업에 선정된 것은 안양시의 적극적인 사업 발굴과 <b>정책</b> 추진 노력이... ",
+      "pubDate": "Thu, 31 Dec 2026 13:52:00 +0900",
+      "category": "정책",
+      "source": "news.ifm.kr"
+    },
+    {
+      "title": "[신년사] 정용래 대전 유성구청장 “2027년, ‘승풍파랑’ 자세로 글로...",
+      "originallink": "https://www.pressian.com/pages/articles/2026123110130961610?utm_source=naver&utm_medium=search",
+      "link": "https://n.news.naver.com/mnews/article/002/0002472851?sid=102",
+      "description": "정 구청장은 신년사를 통해 “2027년은 민선 9기 <b>정책</b>을 본격 추진하는 해이자 글로벌 혁신도시로 도약하는... 이와 함께 <b>청년</b>·과학기술 인재·외국인의 정주 여건 개선에도 힘을 쏟는다. 아울러 지속가능한 도시 조성을... ",
+      "pubDate": "Thu, 31 Dec 2026 13:52:00 +0900",
+      "category": "정책",
+      "source": "pressian.com"
+    },
+    {
+      "title": "농업용 면세유, 2029년말까지 유지…2027년 농업분야 국세·지방세 특례...",
+      "originallink": "https://www.nongmin.com/article/20261231500050",
+      "link": "https://n.news.naver.com/mnews/article/662/0000111726?sid=100",
+      "description": "2년(<b>청년</b> 농업법인의 경우 4년) 안에 취득하는 영농영 부동산 취득세 75%, 영농조합법인·농업회사법인의 유통·가공용 부동산 취득세·재산세 50%를 깎아주는 혜택도 3년간 유지된다. 김정주 농식품부 농업<b>정책</b>관은... ",
+      "pubDate": "Thu, 31 Dec 2026 13:52:00 +0900",
+      "category": "정책",
+      "source": "nongmin.com"
+    },
+    {
+      "title": "반도체 호황에 3조 원 시대…성수석 이천시장 &quot;성장 결실 시민께&quot;",
+      "originallink": "https://www.nocutnews.co.kr/news/6629672?utm_source=naver&utm_medium=article&utm_campaign=20261231135141",
+      "link": "https://n.news.naver.com/mnews/article/079/0004225662?sid=102",
+      "description": "시민 <b>생활</b>에 필요한 사업에는 적극적으로 투자한다는 것이 성 시장의 재정 운용 원칙이다. 15만 평 반도체 설계연구단지…지역화폐도 역대 최대 반도체 산업의 성장이 지역 기업의 경쟁력 강화와 <b>청년</b> 일자리 창출... ",
+      "pubDate": "Thu, 31 Dec 2026 13:52:00 +0900",
       "category": "생활",
       "source": "nocutnews.co.kr"
     },
     {
-      "title": "추경호 대구시장 “기업·<b>청년</b>·골목 ‘한번 해보자’ 활력 더할 것”",
-      "originallink": "https://www.kukinews.com/article/view/kuk202612300127?mtm_campaign=naver",
-      "link": "https://www.kukinews.com/article/view/kuk202612300127?mtm_campaign=naver",
-      "description": "이어 “<b>생활</b> 속 위험을 줄이고 <b>복지</b>와 건강을 세심히 살피는 한편 문화예술과 스포츠 또한 활성화시켜 시민 여러분의 일상을 안전하고 풍요롭게 하겠다”고 밝혔다. <b>청년</b>들의 지역 정착을 위한 정책 추진 의지도... ",
-      "pubDate": "Wed, 30 Dec 2026 13:42:00 +0900",
+      "title": "스마일게이트 희망스튜디오, 게임 IP로 꽃피우는 나눔 문화",
+      "originallink": "https://sports.hankooki.com/news/articleView.html?idxno=6946204",
+      "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946204",
+      "description": "그간의 공로를 인정받아 올해 성남시장 사회<b>복지</b>유공 표창을 받았다. 2019년부터 지난해까지 로스트아크를... 자립준비<b>청년</b>들이 보호시설을 떠나기 전 독립 <b>생활</b>을 미리 경험할 수 있는 공간인 '이클립스 하우스' 조성을... ",
+      "pubDate": "Thu, 31 Dec 2026 13:52:00 +0900",
       "category": "생활",
-      "source": "kukinews.com"
+      "source": "sports.hankooki.com"
     },
     {
-      "title": "오산시, 민선 9기 출범 후반기 10대 시정뉴스 발표",
-      "originallink": "https://gg.newdaily.co.kr/site/data/html/2026/12/30/2026123050159.html",
-      "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/30/2026123050159.html",
-      "description": "등 <b>복지</b>행정 성과를 거뒀다. <b>청년</b>과 신혼부부의 안정적인 정착을 위한 주거·출산 정책도 확대했다. 주택... 오산시는 이번에 발표한 주요 시정뉴스를 바탕으로 2027년에도 교통·산업·<b>복지</b> 등 시민 <b>생활</b>과 밀접한 분야의... ",
-      "pubDate": "Wed, 30 Dec 2026 13:42:00 +0900",
+      "title": "부모 농지 빌려도 영농정착금 지원",
+      "originallink": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84526",
+      "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84526",
+      "description": "농림축산식품부는 12월 28일 이 같은 내용을 담은 '2027년 <b>청년</b>농 지원<b>정책</b> 개편방안'을 확정했다고 밝혔다. 그동안 부부 중 한 사람만 영농정착지원금을 받을 수 있었고 후계농육성자금 대출 한도도 가구당 5억원이었다.... ",
+      "pubDate": "Thu, 31 Dec 2026 13:50:00 +0900",
+      "category": "정책",
+      "source": "chukkyung.co.kr"
+    },
+    {
+      "title": "[2027 신년메시지] 김호 농어업·농어촌특별위원장",
+      "originallink": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84491",
+      "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84491",
+      "description": "<b>청년</b> 농어업인의 안정적인 진입과 정착을 위해 농지, 주거, 금융, 교육 등 <b>정책</b> 간 연계를 강화할 수 있는 방안을 마련하여 <b>청년</b>들이 농어업·농어촌의 미래를 주도할 수 있는 여건을 조성토록 하겠습니다. 농어촌... ",
+      "pubDate": "Thu, 31 Dec 2026 13:50:00 +0900",
+      "category": "정책",
+      "source": "chukkyung.co.kr"
+    },
+    {
+      "title": "익산시, <b>청년</b>·신중년 신규 채용기업 지원 확대…1인당 최대 840만 원",
+      "originallink": "https://www.newspim.com/news/view/20261231000558",
+      "link": "https://www.newspim.com/news/view/20261231000558",
+      "description": "익산시청 전경[사진=뉴스핌DB] 2026.12.31 lbs0964@newspim.com 이번 사업은 지역 중소기업이 미<b>취업</b> <b>청년</b>과... 등 관련 서류를 준비해 모집 기간 내 익산시청 <b>청년</b><b>일자리</b>과를 방문하거나 등기우편으로 신청하면 된다.",
+      "pubDate": "Thu, 31 Dec 2026 13:50:00 +0900",
+      "category": "일자리",
+      "source": "newspim.com"
+    },
+    {
+      "title": "[신년사] 이용우 부여군수 &quot;2027년, 부여 대전환 원년 만들 것&quot;",
+      "originallink": "http://www.dtnews24.com/news/articleView.html?idxno=819178",
+      "link": "http://www.dtnews24.com/news/articleView.html?idxno=819178",
+      "description": "만들며, <b>생활</b>·문화·체육 인프라를 확대하고, 돌봄·교육·주거·교통 <b>복지</b>를 확충해 부여의 미래 성장 기반을... 여성농업인 행복바우처를 복원·확대하고 스마트팜과 <b>청년</b>농업인 육성을 통해 부여 농업을 이끌어 갈 새로운... ",
+      "pubDate": "Thu, 31 Dec 2026 13:50:00 +0900",
       "category": "생활",
-      "source": "gg.newdaily.co.kr"
+      "source": "dtnews24.com"
     },
     {
-      "title": "'수출 1조달러' 한국의 빛과 그림자…2026년 다섯 장면",
-      "originallink": "https://www.sidae.com/article/2026122913525032770",
-      "link": "https://n.news.naver.com/mnews/article/417/0001169691?sid=100",
-      "description": "반도체 호황, <b>청년</b> <b>일자리</b>는 절벽 한국은 지난달 19일 독일, 미국, 중국에 이어 세계 네 번째로 연간 수출... <b>청년 취업</b>자는 14만6000명 줄어든 334만5000명으로 49개월째 감소했다. 25~29세 고용률이 0.5%포인트 올라 27개월... ",
-      "pubDate": "Wed, 30 Dec 2026 13:38:00 +0900",
-      "category": "일자리",
-      "source": "sidae.com"
-    },
-    {
-      "title": "[신년사] 허태정 대전시장, 8조 원 예산 시대... <b>일자리</b>·민생·도시 혁...",
-      "originallink": "https://www.newsworker.co.kr/news/articleView.html?idxno=522503",
-      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522503",
-      "description": "지역의 고용률을 현재 68%대에서 2030년까지 70%대로 높인다는 목표 아래 대전형 <b>일자리</b> 통합 플랫폼에 AI 기반 맞춤형 <b>취업</b> 지원을 도입하고 인재 양성 체계와 연계하며, 이전 공공기관의 <b>청년</b> 채용 기회를 넓히는 데도... ",
-      "pubDate": "Wed, 30 Dec 2026 13:36:00 +0900",
-      "category": "일자리",
+      "title": "[신년사] 김홍열 청양군수, 혁고정신으로 새해 도약... 민생·농업·관광...",
+      "originallink": "https://www.newsworker.co.kr/news/articleView.html?idxno=522815",
+      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522815",
+      "description": "활성화와 <b>청년</b>창업 지원을 접목해 사계절 찾고 머무는 지역으로 발전시킬 방침이다. 주민 <b>생활</b> 안정을 위해 농어촌 기본소득과 24시간 안심케어, 청빛 프로젝트를 추진하며 아동부터 노년층까지 세대를 아우르는 <b>복지</b>... ",
+      "pubDate": "Thu, 31 Dec 2026 13:50:00 +0900",
+      "category": "생활",
       "source": "newsworker.co.kr"
     },
     {
-      "title": "쿠팡, 고졸 <b>청년</b> 130명 영남이공대와 합숙 캠프",
-      "originallink": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284981",
-      "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284981",
-      "description": "지역 <b>청년</b> <b>일자리</b> 미스매치를 완화하는 데 기여하고 있다. 한국항만물류고 3학년 서현우 학생은 &quot;졸업 전 진로를 확정하고 쿠팡 <b>취업</b>까지 이어져 기쁘다&quot;며 &quot;물류 기초를 쌓아 향후 오토메이션 관련 직무로 커리어를... ",
-      "pubDate": "Wed, 30 Dec 2026 13:32:00 +0900",
+      "title": "[신년사] 장기수 천안시장 &quot;천안의 다음 10년, 그리고 다음 세대의 삶을...",
+      "originallink": "https://www.pressian.com/pages/articles/2026123111462533547?utm_source=naver&utm_medium=search",
+      "link": "https://n.news.naver.com/mnews/article/002/0002472843?sid=102",
+      "description": "<b>취업</b>자 수는 역대 최고인 39만 명에 이르렀고, 전국 지방정부 <b>일자리</b>대상에서 국무총리상을 수상했습니다.... 24시간 소아진료와 야간돌봄을 강화하고, <b>청년</b>의 <b>취업</b>과 정착, 중장년의 새로운 출발을 지원하며, 어르신의... ",
+      "pubDate": "Thu, 31 Dec 2026 13:49:00 +0900",
       "category": "일자리",
-      "source": "businesskorea.co.kr"
+      "source": "pressian.com"
     },
     {
-      "title": "김민석 “공공기관 <b>청년</b>의무고용 비율 5%로 늘릴 것”",
-      "originallink": "https://www.metroseoul.co.kr/article/20261230500206",
-      "link": "https://www.metroseoul.co.kr/article/20261230500206",
-      "description": "최근 정치권에선 <b>청년</b> <b>일자리</b> 확대가 주요 아젠다로 떠오르고 있는데, 민주당이 법정 정년을 65세로 연장하는 정년연장을 추진하면서 <b>청년</b> 신규 채용 <b>일자리</b>가 감소할 것이라는 우려가 나오고 있다. <b>취업</b> 준비 <b>청년</b>이... ",
-      "pubDate": "Wed, 30 Dec 2026 13:32:00 +0900",
-      "category": "일자리",
-      "source": "metroseoul.co.kr"
+      "title": "익산시, 내년 시민<b>생활</b> 지원 확대...'이렇게 달라진다'",
+      "originallink": "https://www.newspim.com/news/view/20261231000553",
+      "link": "https://www.newspim.com/news/view/20261231000553",
+      "description": "전북 익산시는 새해 출산·양육부터 <b>청년</b>, <b>복지</b>, 교통, 지역경제까지 시민 <b>생활</b>과 밀접한 분야의 지원을 확대하고 각종 제도를 개선한다고 31일 밝혔다. 이번에 달라지는 시책은 시민들의 <b>생활</b>비 부담을 줄이고... ",
+      "pubDate": "Thu, 31 Dec 2026 13:49:00 +0900",
+      "category": "생활",
+      "source": "newspim.com"
     },
     {
-      "title": "경제성장 온기가 <b>일자리</b>와 소득으로…'국민<b>일자리</b> 프로젝트' 시동",
-      "originallink": "https://www.korea.kr/news/policyNewsView.do?newsId=148978923&call_from=naver_news",
-      "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978923&call_from=naver_news",
-      "description": "기업의 <b>청년</b> 채용과 <b>청년</b>의 <b>취업</b> 및 장기근속을 유도하기 위해 <b>청년</b><b>일자리</b>도약장려금 지원 규모를 16만 명으로 늘린다. K-뉴딜 아카데미 등 직무역량 프로그램을 수료한 <b>청년</b>을 채용하는 기업에 채용연계 장려금을... ",
-      "pubDate": "Wed, 30 Dec 2026 13:30:00 +0900",
+      "title": "<b>청년</b> 일 경험 지원, 동백전 캐시백 상향···2027년 부산, 바뀌는 정책...",
+      "originallink": "https://www.khan.co.kr/article/202612311346001",
+      "link": "https://n.news.naver.com/mnews/article/032/0003492446?sid=102",
+      "description": "2027년 부산에서는 <b>청년</b>에게 <b>취업</b> 경험을 제공하는 첫 경력 보장제가 시행된다. 4월부터 수정산터널이 무료로 전환된다. 부산시는 31일 <b>일자리</b>·기회, 돌봄·복지, 주거·안전·교통, 문화·관광·여가 등 4대 분야의 50가지... ",
+      "pubDate": "Thu, 31 Dec 2026 13:46:00 +0900",
+      "category": "일자리",
+      "source": "khan.co.kr"
+    },
+    {
+      "title": "윤상현 의원 &quot;<b>청년</b>이 직접 정책 제안&quot;…디지털 플랫폼 '모두의<b>청년</b>' 추...",
+      "originallink": "https://www.newspim.com/news/view/20261231000565",
+      "link": "https://www.newspim.com/news/view/20261231000565",
+      "description": "'모두의<b>청년</b>'은 대학생과 <b>취업</b>준비생, 사회초년생 등을 대상으로 교육·<b>일자리</b>·주거·금융·복지·창업 등 <b>청년</b>들의 삶과 밀접한 분야의 정책 정보를 제공하고 새로운 정책을 발굴하는 플랫폼이다. 윤상현 국민의힘 의원.... ",
+      "pubDate": "Thu, 31 Dec 2026 13:45:00 +0900",
+      "category": "일자리",
+      "source": "newspim.com"
+    },
+    {
+      "title": "[신년사] 전문학 대전시 서구청장 &quot;일상에 희망과 웃음 가득하기를 기원...",
+      "originallink": "https://news.tf.co.kr/read/national/2407637.htm",
+      "link": "https://n.news.naver.com/mnews/article/629/0000566987?sid=102",
+      "description": "있는 <b>일자리</b>를 늘려 나가겠습니다. <b>청년</b>들이 우리 서구에서 꿈을 펼치고 안정적으로 정착할 수 있도록<b>청년</b> 창업 통합지원 거점을 구축하고 <b>취업</b>·창업 기회를 확대하는 한편 맞춤형 주거지원과 <b>청년</b>주택 조성사업도 차질... ",
+      "pubDate": "Thu, 31 Dec 2026 13:43:00 +0900",
+      "category": "일자리",
+      "source": "news.tf.co.kr"
+    },
+    {
+      "title": "증평군 “내년 ‘머물고 싶은 도시’ 만든다”",
+      "originallink": "http://www.inews24.com/view/9993924",
+      "link": "https://n.news.naver.com/mnews/article/031/0001088612?sid=102",
+      "description": "<b>청년</b> 창업·<b>취업</b>과 소상공인 지원을 통해 <b>일자리</b> 창출도 도모한다. 농업은 공유형 스마트팜과 원예생산시설을 확충하고, 500년 역사의 증평인삼을 식품·미용·체험·관광산업과 연계해 부가가치를 높인다. 관광 분야에선... ",
+      "pubDate": "Thu, 31 Dec 2026 13:42:00 +0900",
+      "category": "일자리",
+      "source": "inews24.com"
+    },
+    {
+      "title": "지방 <b>취업</b> <b>청년</b> 1800만원 지원…'2027년 달라지는 제도' 한눈에",
+      "originallink": "https://www.newsworks.co.kr/news/articleView.html?idxno=908764",
+      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908764",
+      "description": "지방에 <b>취업</b>한 <b>청년</b>에게 <b>청년</b><b>일자리</b>도약장려금을 최대 1800만원까지 지원한다. 저신용자에게는 연 4.5% 금리, 10년 분할 상환 조건의 긴급 자금을 지원한다. 재정경제부는 31일 이 같은 내용 등 범부처 정책 변경 사항... ",
+      "pubDate": "Thu, 31 Dec 2026 13:42:00 +0900",
+      "category": "일자리",
+      "source": "newsworks.co.kr"
+    },
+    {
+      "title": "[2027 달라지는 것] 미<b>취업</b> <b>청년</b>도 월 65만원 구직촉진수당 받는다",
+      "originallink": "https://www.newspim.com/news/view/20261231000516",
+      "link": "https://www.newspim.com/news/view/20261231000516",
+      "description": "정부 인공지능(AI) 교육·훈련을 받은 19~34세 미<b>취업</b> <b>청년</b>을 채용한 기업에 <b>청년</b> 인건비 월 최대 225만원과 멘토수당 월 10만원 등을 지원하는 <b>청년</b> AI 첫 <b>일자리</b> 경력 지원사업도 내년부터 운영된다. 지원 규모는 <b>청년</b>... ",
+      "pubDate": "Thu, 31 Dec 2026 13:38:00 +0900",
+      "category": "일자리",
+      "source": "newspim.com"
+    },
+    {
+      "title": "새해 내 생활을 바꿀 정책 350건…<b>일자리</b>부터 결혼·육아·노후까지",
+      "originallink": "https://www.korea.kr/news/policyNewsView.do?newsId=148979056&call_from=naver_news",
+      "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148979056&call_from=naver_news",
+      "description": "먼저 <b>청년</b><b>일자리</b>도약장려금을 확대해 지방 중소·중견기업에 <b>취업</b>한 <b>청년</b>에게 2년간 1440만~1800만 원의 <b>취업</b>·근속 지원금을 지급한다. 새해 1학기부터 대학생 현장실습 참여 기회를 확대하고 월 230만 원 내외의 실습... ",
+      "pubDate": "Thu, 31 Dec 2026 13:36:00 +0900",
       "category": "일자리",
       "source": "korea.kr"
     },
     {
-      "title": "목원대, <b>취업</b>지원 우수사례 공모전서 2년 연속 대상 배출",
-      "originallink": "https://www.ggilbo.com/news/articleView.html?idxno=1202494",
-      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202494",
-      "description": "목원대 대학<b>일자리</b>플러스본부는 지난해에 이어 올해도 졸업생 특화프로그램에 참여한 졸업생이 대상에 선정됐다고 30일 밝혔다. 졸업 이후에도 <b>청년</b>들의 진로 설계부터 <b>취업</b>까지 지원하는 맞춤형 <b>취업</b>지원 체계가 성과를... ",
-      "pubDate": "Wed, 30 Dec 2026 13:28:00 +0900",
+      "title": "윤상현, <b>청년</b> 정책 플랫폼 ‘모두의<b>청년</b>’ 추진…“<b>청년</b>이 직접 제안”",
+      "originallink": "https://www.joongang.co.kr/article/25492426",
+      "link": "https://n.news.naver.com/mnews/article/025/0003576510?sid=100",
+      "description": "‘모두의<b>청년</b>’은 대학생과 <b>취업</b>준비생, 사회초년생, <b>청년</b> 직장인 등을 대상으로 교육·<b>일자리</b>·주거·금융·복지·창업·문화 등 분야의 정책 정보를 제공하는 플랫폼이다. <b>청년</b>들은 필요한 정책을 직접 제안하고 다른... ",
+      "pubDate": "Thu, 31 Dec 2026 13:31:00 +0900",
       "category": "일자리",
-      "source": "ggilbo.com"
+      "source": "joongang.co.kr"
     },
     {
-      "title": "진천군, '<b>일자리</b>에서 정착까지' 민선 9기 고용정책 청사진 제시",
-      "originallink": "https://www.ccdailynews.com/news/articleView.html?idxno=2459159",
-      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459159",
-      "description": "'JOB-Care AI 모델' 연계 매칭, <b>청년취업</b>지원관제, 자격증 응시료·정착 장려금을 지원하고, 여성·중장년·노인·장애인 맞춤형 <b>일자리</b>를 늘린다. 기숙사 임차비, <b>청년</b> 월세 지원, 통근버스 운행으로 주거·이동 부담을... ",
-      "pubDate": "Wed, 30 Dec 2026 13:28:00 +0900",
+      "title": "박병권 부천시의장 &quot;도시의 변화가 시민의 하루를 나아지게 하는가&quot;",
+      "originallink": "https://www.asiatime.co.kr/article/20261231500178",
+      "link": "https://www.asiatime.co.kr/article/20261231500178",
+      "description": "기업 유치와 산업 지원이 지역기업의 성장과 <b>청년 취업</b>으로 이어지도록 지역기업과의 협력, 인재 양성, <b>일자리</b> 연계 방안이 구체적으로 마련돼 있는지 점검하겠다고 했다. 인공지능(AI) 등 기술 변화에 대응하는 기업과... ",
+      "pubDate": "Thu, 31 Dec 2026 13:30:00 +0900",
       "category": "일자리",
-      "source": "ccdailynews.com"
+      "source": "asiatime.co.kr"
     },
     {
-      "title": "충북 <b>일자리</b>, 20대는 돌아왔지만··· &quot;더 오래 일하고 25만 원 덜 받는...",
-      "originallink": "https://www.ggilbo.com/news/articleView.html?idxno=1202513",
-      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202513",
-      "description": "▲ 자료: 국가데이터처, 경제활동인구조사·장래인구추계(시도편, 2022년 기준) / 주: 65세 이상은 전체에서 15~64세 <b>취업</b>자를 뺀 값 출처: 충북연구원, 「충북의 <b>일자리</b> 여건 진단 및 지속가능성 확보 방안」 <b>청년</b>들이... ",
-      "pubDate": "Wed, 30 Dec 2026 13:28:00 +0900",
+      "title": "새해에는 지방 국립대 신입생 등록금 ‘0원’…3~5세 무상교육·보육",
+      "originallink": "https://www.sedaily.com/article/20133081?ref=naver",
+      "link": "https://n.news.naver.com/mnews/article/011/0004698411?sid=102",
+      "description": "<b>청년</b>층의 노동시장 진입을 돕기 위한 <b>일자리</b> 경험 제공과 인공지능(AI) 인재 육성 등 미래 인재 양성을... 경력을 쌓을 기회가 없어 <b>취업</b> 시장 진입에 어려움을 겪는 대학생을 위해 이른바 ‘첫 경력’을 만들어 주는... ",
+      "pubDate": "Thu, 31 Dec 2026 13:19:00 +0900",
       "category": "일자리",
-      "source": "ggilbo.com"
+      "source": "sedaily.com"
     },
     {
-      "title": "진천군, '<b>일자리</b>에서 정착까지' ··· 민선9기 고용정책 청사진 제시",
-      "originallink": "https://www.ggilbo.com/news/articleView.html?idxno=1202552",
-      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202552",
-      "description": "한국고용정보원의 'JOB-Care AI 모델'과 연계한 <b>일자리</b> 매칭 시스템, <b>청년취업</b>지원관제를 도입하고 자격증 응시료와 정착 장려금 지원을 병행한다. 여성·중장년·노인·장애인 등 계층별 맞춤형 <b>일자리</b>를 확대하는 한편... ",
-      "pubDate": "Wed, 30 Dec 2026 13:28:00 +0900",
+      "title": "[신년사] 장기수 천안시장, 성장·행복·변화의 새해... 고용률 70% 목표",
+      "originallink": "https://www.newsworker.co.kr/news/articleView.html?idxno=522828",
+      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522828",
+      "description": "천안시가 민선 9기 임기 중 <b>일자리</b> 13만 개 지원과 고용률 70% 달성을 목표로 기업 투자와 인재 양성을... 돌봄 분야에서는 24시간 소아진료와 야간돌봄을 강화하고 <b>청년</b>의 <b>취업</b>·정착과 중장년의 재출발, 어르신의 건강한... ",
+      "pubDate": "Thu, 31 Dec 2026 13:16:00 +0900",
       "category": "일자리",
-      "source": "ggilbo.com"
+      "source": "newsworker.co.kr"
     },
     {
-      "title": "[신년사] 주낙영 경주시장",
-      "originallink": "http://www.breaknews.com/1265411",
-      "link": "http://www.breaknews.com/1265411",
-      "description": "의료․요양 통합돌봄 서비스를 본격 추진하는 한편, 노인<b>일자리</b>와 무료택시... <b>청년</b>들이 가장 고민하는 <b>취업</b>과 주거, 결혼의 부담을 덜고, 경주에서 미래를 설계할... ",
-      "pubDate": "Wed, 30 Dec 2026 13:26:00 +0900",
+      "title": "[AI와 휴먼 공존시대] 기술은 진화하고 일손은 줄고···해법은 '사람'",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331934",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331934",
+      "description": "한국고용정보원은 지난해 2월 연평균 2%의 경제성장을 뒷받침하기 위해 2034년까지 기본 전망보다 <b>취업</b>자... ◇AI 시대, 사람을 키우는 방식도 바뀌어야 AI가 기존 인력 업무 효율을 높이는 사이 <b>청년</b> <b>일자리</b>에선 다른... ",
+      "pubDate": "Thu, 31 Dec 2026 13:16:00 +0900",
       "category": "일자리",
-      "source": "breaknews.com"
+      "source": "pointdaily.co.kr"
     },
     {
-      "title": "양오봉 전북대 총장 &quot;공공기관 이전, 인재가 머무는 전북 만드는 전환점...",
-      "originallink": "https://news.tf.co.kr/read/national/2407123.htm",
-      "link": "https://n.news.naver.com/mnews/article/629/0000566565?sid=102",
-      "description": "다시 <b>청년</b> 정착으로 이어지는 지역혁신 생태계를 구축해야 한다는 것이다. 양오봉 전북대 총장은 30일... 특히 국민연금 기금운용본부를 중심으로 <b>형성</b>된 <b>금융</b>·<b>자산</b>운용 기반에 농생명과 공간정보 분야까지 더해지면서... ",
-      "pubDate": "Wed, 30 Dec 2026 13:25:00 +0900",
+      "title": "부산시, 지역 <b>일자리</b> 86만개 목표로 '민선 9기 종합계획' 수립",
+      "originallink": "https://www.pressian.com/pages/articles/2026123111403162244?utm_source=naver&utm_medium=search",
+      "link": "https://n.news.naver.com/mnews/article/002/0002472837?sid=102",
+      "description": "부산시는 경제계와 노동계, 전문가 등의 의견과 <b>일자리</b>위원회 심의를 거쳐 '민선 9기 <b>일자리</b>대책 종합계획'을 수립했다고 31일 밝혔다. 해양수산부와 주요 해운기업의 부산 이전을 지역 <b>청년</b>들의 <b>취업</b>과 정착으로... ",
+      "pubDate": "Thu, 31 Dec 2026 13:13:00 +0900",
+      "category": "일자리",
+      "source": "pressian.com"
+    },
+    {
+      "title": "[신년사] 추미애 지사, '공공주택 공급 확대'…남종섭 '재정위기 극복'...",
+      "originallink": "https://www.consumernews.co.kr/news/articleView.html?idxno=771725",
+      "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771725",
+      "description": "만큼 <b>일자리</b>와 배움의 기회도 넓어진다&quot;고 말했다. 세계 최대 규모의 반도체 클러스터 조성과 관련해서는... 이어 <b>청년 취업</b>과 창업, 내 집 마련, 출산 등을 언급하며 &quot;도민 한 분 한 분이 그토록 바라던 일을 이루는 것... ",
+      "pubDate": "Thu, 31 Dec 2026 13:06:00 +0900",
+      "category": "일자리",
+      "source": "consumernews.co.kr"
+    },
+    {
+      "title": "AI가 목표 직업까지 경력경로 설계",
+      "originallink": "https://www.naeil.com/news/read/614249?ref=naver",
+      "link": "https://www.naeil.com/news/read/614249?ref=naver",
+      "description": "우리나라에서는 한 해 385만명이 <b>일자리</b>를 옮기고 이 가운데 절반은 다른 업종으로 이동한다. 하지만... 조정숙 노동부 고용지원정책관은 “시범 운영에서 나온 의견을 반영해 <b>청년</b>의 첫 <b>취업</b>부터 중장년의 전직까지... ",
+      "pubDate": "Thu, 31 Dec 2026 13:02:00 +0900",
+      "category": "일자리",
+      "source": "naeil.com"
+    },
+    {
+      "title": "임이자 &quot;소득은 줄고 물가는 뛰고…민생 성적표 최악&quot;",
+      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3797743",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3797743",
+      "description": "<b>청년</b> <b>일자리</b>와 건설업 고용 상황도 문제로 지목했다. <b>청년 취업</b>자가 1년 새 14만6천명 줄고 <b>청년</b> 고용률은 43.2%로 떨어졌으며, 건설업 <b>취업</b>자도 5만9천명 감소해 31개월 연속 줄었다고 밝혔다. 골목상권과 자영업자들의... ",
+      "pubDate": "Thu, 31 Dec 2026 13:02:00 +0900",
+      "category": "일자리",
+      "source": "gukjenews.com"
+    },
+    {
+      "title": "강원랜드 신입직 채용 4043명 지원…80.9대 1 역대 최대",
+      "originallink": "https://www.pressian.com/pages/articles/2026123112530034574?utm_source=naver&utm_medium=search",
+      "link": "https://n.news.naver.com/mnews/article/002/0002472831?sid=102",
+      "description": "특히 <b>청년 취업</b>난이 지속되는 가운데, 미래에 발생할 것으로 예상되는 결원에 대비하는 조기채용을 추진하는 등 <b>청년</b>들에게 보다 많은 <b>취업</b> 기회를 제공하고 양질의 <b>일자리</b>를 창출하기 위해 노력하고 있다. 김도균... ",
+      "pubDate": "Thu, 31 Dec 2026 13:01:00 +0900",
+      "category": "일자리",
+      "source": "pressian.com"
+    },
+    {
+      "title": "새해부터 <b>월세</b> 세액공제 최대 238만원…다주택자 양도세 중과 2년 한시 ...",
+      "originallink": "https://www.ziksir.com/news/articleView.html?idxno=159196",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=159196",
+      "description": "전세와 <b>월세</b>가 결합된 반전세 거주 <b>청년</b>을 위한 <b>청년</b> 전<b>월세</b> 결합보증 상품도 2027년 출시가 예정돼 있다. ◇리모델링 동의율 70%로 완화…정비사업 금융지원 확대 노후 공동주택의 <b>주거</b>환경 개선을 위한 리모델링... ",
+      "pubDate": "Thu, 31 Dec 2026 12:54:00 +0900",
+      "category": "주거",
+      "source": "ziksir.com"
+    },
+    {
+      "title": "새해 <b>금융</b>제도 어떻게 바뀌나…&quot;주담대 까다로워지고 서민<b>금융</b> 확대&quot;",
+      "originallink": "https://www.mediapen.com/news/view/1148266",
+      "link": "https://www.mediapen.com/news/view/1148266",
+      "description": "주택<b>금융</b>에서는 전세대출 보증비율과 총부채원리금상환비율(DSR) 산정 등 대출규제를 한층 강화한 반면, 서민·소상공인을 대상으로 하는 <b>금융</b>지원을 늘리기로 했다. 아울러 <b>청년</b>층의 <b>자산 형성</b>을 돕기 위한 신규... ",
+      "pubDate": "Thu, 31 Dec 2026 12:04:00 +0900",
       "category": "금융",
-      "source": "news.tf.co.kr"
+      "source": "mediapen.com"
+    },
+    {
+      "title": "<b>청년</b>층 주식·펀드 투자도 양극화…상·하위 보유액 51배 차이",
+      "originallink": "https://biz.sbs.co.kr/article_hub/20000356079?division=NAVER",
+      "link": "https://n.news.naver.com/mnews/article/374/0000552296?sid=101",
+      "description": "전문가들은 부동산 뿐만 아니라, <b>금융자산</b>에서도 <b>자산</b> 불평등이 심화할 가능성에 주목하고, 저<b>자산</b>, 저소득 <b>청년</b>들을 위한 <b>자산 형성</b> 지원 등 정부의 노력을 촉구했습니다. SBS Biz 이한승입니다.",
+      "pubDate": "Thu, 31 Dec 2026 11:46:00 +0900",
+      "category": "금융",
+      "source": "biz.sbs.co.kr"
+    },
+    {
+      "title": "윤상현, <b>청년</b> 정책 플랫폼 '모두의<b>청년</b>' 내년 1월 공개 목표 추진",
+      "originallink": "https://www.incheontoday.com/news/articleView.html?idxno=328599",
+      "link": "https://www.incheontoday.com/news/articleView.html?idxno=328599",
+      "description": "윤 의원은 &quot;2026년 한 해 동안 <b>청년</b>들을 만나고 이들의 일자리와 주거, 소득과 <b>자산 형성</b>, <b>금융</b> 부담 등 현실적인 문제를 고민하면서 <b>청년</b>들의 삶에 실질적인 변화를 가져올 수 있는 <b>청년</b>친화적 정책 발굴의 필요성을... ",
+      "pubDate": "Thu, 31 Dec 2026 11:42:00 +0900",
+      "category": "금융",
+      "source": "incheontoday.com"
+    },
+    {
+      "title": "[새해 달라지는 것] 실거주 종부세 공제 14억·국민연금 10%·아동수당 1...",
+      "originallink": "https://www.straightnews.co.kr/news/articleView.html?idxno=318990",
+      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318990",
+      "description": "부여하는 '생산적<b>금융</b> 개인종합<b>자산</b>관리계좌(ISA)' 제도가 도입된다. 일정 소득 이하의 <b>청년</b> 가입자에게는... 부사관 단기복무장려금은 1000만원에서 1200만원으로 인상되고, 단기복무 부사관의 <b>자산 형성</b>을 위해 월 최대... ",
+      "pubDate": "Thu, 31 Dec 2026 11:26:00 +0900",
+      "category": "금융",
+      "source": "straightnews.co.kr"
+    },
+    {
+      "title": "[2027 <b>금융</b>권 변화] 국내 투자에 세제 혜택…서민 대출금리 낮춘다",
+      "originallink": "https://www.ebn.co.kr/news/articleView.html?idxno=1735534",
+      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735534",
+      "description": "국내 자본시장에 장기 투자하는 개인에게 세제 혜택을 제공하고 제도권 <b>금융</b> 이용이 어려운 서민에게는 보다 저렴한 자금을 공급한다. <b>청년</b>층의 <b>자산 형성</b> 지원도 확대된다. 31일 정부가 발표한 '2027년부터 이렇게... ",
+      "pubDate": "Thu, 31 Dec 2026 11:26:00 +0900",
+      "category": "금융",
+      "source": "ebn.co.kr"
+    },
+    {
+      "title": "윤상현, 플랫폼 ‘모두의 <b>청년</b>’ 구축…<b>청년</b> 목소리 입법으로 연결",
+      "originallink": "https://biz.heraldcorp.com/article/10985156?ref=naver",
+      "link": "https://n.news.naver.com/mnews/article/016/0002743849?sid=100",
+      "description": "윤 의원은 “2026년 한 해 동안 <b>청년</b>들을 만나고 이들의 일자리와 주거, 소득과 <b>자산 형성</b>, <b>금융</b> 부담 등 현실적인 문제를 고민하면서 <b>청년</b>들의 삶에 실질적인 변화를 가져올 수 있는 <b>청년</b>친화적 정책 발굴의 필요성을... ",
+      "pubDate": "Thu, 31 Dec 2026 11:12:00 +0900",
+      "category": "금융",
+      "source": "biz.heraldcorp.com"
+    },
+    {
+      "title": "[2027 달라지는 부동산 제도] <b>월세</b> 세액공제 최대 238만 원…다주택자 양...",
+      "originallink": "https://www.g-enews.com/view.php?ud=20261231102341224983d402397f_1",
+      "link": "https://www.g-enews.com/view.php?ud=20261231102341224983d402397f_1",
+      "description": "보증하는 <b>청년</b> 전<b>월세</b> 결합보증 상품 출시를 추진하고 있다. ◇ 리모델링 허가 요건 완화...정비사업 금융지원 확대 추진 노후 공동주택의 <b>주거</b>환경 개선을 위한 제도 개선도 이뤄진다. 내년 1월 1일부터... ",
+      "pubDate": "Thu, 31 Dec 2026 11:02:00 +0900",
+      "category": "주거",
+      "source": "g-enews.com"
+    },
+    {
+      "title": "윤상현, 정책 플랫폼 ‘모두의<b>청년</b>’ 추진…“<b>청년</b>이 직접 정책 제안”",
+      "originallink": "https://www.khan.co.kr/article/202612311056001",
+      "link": "https://n.news.naver.com/mnews/article/032/0003492410?sid=100",
+      "description": "윤 의원은 “2026년 한 해 동안 <b>청년</b>들을 만나고 이들의 일자리와 주거, 소득과 <b>자산 형성</b>, <b>금융</b> 부담 등 현실적인 문제를 고민하면서 <b>청년</b> 친화적 정책 발굴의 필요성을 절감했다”며 “기성세대의 시각에서 <b>청년</b> 정책을... ",
+      "pubDate": "Thu, 31 Dec 2026 10:56:00 +0900",
+      "category": "금융",
+      "source": "khan.co.kr"
+    },
+    {
+      "title": "연 4.5% ‘민생지킴크레딧’ 신설⋯햇살론 이자 절반 환급 [새해 달라지...",
+      "originallink": "https://www.etoday.co.kr/news/view/2667294",
+      "link": "https://www.etoday.co.kr/news/view/2667294",
+      "description": "<b>금융</b>위가 예상한 평균 금리는 연 3%대다. 미취업 <b>청년</b>의 취업준비 비용을 지원하는 ‘<b>청년</b>기회자금’도... <b>자산형성</b> 지원책으로는 생산적<b>금융</b> 개인종합<b>자산</b>관리계좌(ISA)를 도입한다. 국내 주식 등에 투자할 수... ",
+      "pubDate": "Thu, 31 Dec 2026 10:46:00 +0900",
+      "category": "금융",
+      "source": "etoday.co.kr"
+    },
+    {
+      "title": "[새해 달라지는 것] <b>청년</b> <b>월세</b> 소득기준 274만원으로 상향…보편형 전세...",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519608",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519608",
+      "description": "사진=연합뉴스 새해부터 <b>청년</b>들의 <b>주거</b>비 부담을 덜어주기 위한 지원책이 대폭 확대된다. <b>청년</b> <b>월세</b>... 입주자 모집은 내년 2~3월 LH <b>청약</b>플러스에서 진행할 예정이다. ◆<b>월세</b> 세액공제 한도 1400만원…전세보증금... ",
+      "pubDate": "Thu, 31 Dec 2026 10:42:00 +0900",
+      "category": "주거",
+      "source": "pinpointnews.co.kr"
+    },
+    {
+      "title": "[<b>금융</b>家] 광주은행 ⑫ㅣ 세대교체 인사·조직개편 단행…지역 상생·포...",
+      "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=640292",
+      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640292",
+      "description": "자립 준비 <b>청년</b>을 대상으로 한 '모아보다' 사업에서는 전문 <b>금융</b>교육과 <b>자산 형성</b> 지원을 통해 경제적 자립을 돕고 있다. 올해는 외국인 근로자와 유학생을 위한 <b>금융</b>교육도 새롭게 시작해 사회공헌사업의 범위를... ",
+      "pubDate": "Thu, 31 Dec 2026 10:38:00 +0900",
+      "category": "금융",
+      "source": "cbci.co.kr"
+    },
+    {
+      "title": "19~34세 상위 20% 순<b>자산</b>, 하위20% 보다 51배 많아",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900152",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900152",
+      "description": "박 교수는 &quot;부모로부터의 상속·증여 등으로 여력이 있는 고(高)<b>자산</b>층 <b>청년</b>을 중심으로 <b>금융자산</b> 격차가 더욱 커질 수 있다&quot;며 &quot;저(低)<b>자산</b>·저소득 <b>청년</b>을 위한 <b>자산 형성</b> 지원 등을 통한 정부의 노력이... ",
+      "pubDate": "Thu, 31 Dec 2026 10:36:00 +0900",
+      "category": "금융",
+      "source": "hansbiz.co.kr"
+    },
+    {
+      "title": "윤상현 &quot;<b>청년</b> 정책 한곳에…AI 플랫폼 구축 추진&quot;",
+      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3797546",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3797546",
+      "description": "윤 의원은 &quot;2026년 한 해 동안 <b>청년</b>들을 만나고 이들의 일자리와 주거, 소득과 <b>자산 형성</b>, <b>금융</b> 부담 등 현실적인 문제를 고민하면서 <b>청년</b>친화적 정책 발굴의 필요성을 절감했다&quot;고 밝혔다. 이어 &quot;기성세대의 시각에서 <b>청년</b>... ",
+      "pubDate": "Thu, 31 Dec 2026 10:36:00 +0900",
+      "category": "금융",
+      "source": "gukjenews.com"
+    },
+    {
+      "title": "국내주식 2억 굴려도 세금 ‘0원’…‘생산적<b>금융</b> ISA’ 상반기 출격",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=02299286645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "link": "https://n.news.naver.com/mnews/article/018/0006433226?sid=101",
+      "description": "새해 국내 자본시장의 장기 투자와 국민 <b>자산 형성</b>을 돕는 ‘생산적<b>금융</b> 개인종합<b>자산</b>관리계좌(ISA)’가 첫선을 보인다. 계좌에서 발생하는 이자·배당소득에 대해 비과세 혜택을 제공하고, <b>청년</b>층에는 연말정산... ",
+      "pubDate": "Thu, 31 Dec 2026 10:05:00 +0900",
+      "category": "금융",
+      "source": "edaily.co.kr"
+    },
+    {
+      "title": "<b>청년</b><b>월세</b> 소득기준 154만→274만원…보편형 전세임대 5000가구 신설",
+      "originallink": "https://www.news1.kr/realestate/general/6403987",
+      "link": "https://n.news.naver.com/mnews/article/421/0009374212?sid=101",
+      "description": "내년부터 <b>청년</b><b>월세</b> 지원을 받을 수 있는 소득 기준이 1인 가구 기준 월 154만 원에서 274만 원으로... 입주자 모집은 내년 2~3월 LH <b>청약</b>플러스에서 진행할 예정이다. 전세보증금 반환보증료 지원 대상도 확대한다.... ",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 +0900",
+      "category": "주거",
+      "source": "news1.kr"
+    },
+    {
+      "title": "<b>청년</b>층 주식·펀드 보유액 격차 51배",
+      "originallink": "https://www.goodnews1.com/news/articleView.html?idxno=468154",
+      "link": "https://www.goodnews1.com/news/articleView.html?idxno=468154",
+      "description": "박영삼 교수는 &quot;부모로부터의 상속·증여 등으로 여력이 있는 고<b>자산</b>층 <b>청년</b>을 중심으로 <b>금융자산</b> 격차가 더욱 커질 수 있다&quot;며 &quot;저<b>자산</b>·저소득 <b>청년</b>을 위한 <b>자산 형성</b> 지원 등 정부의 노력이 필요하다&quot;고 말했다.",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 +0900",
+      "category": "금융",
+      "source": "goodnews1.com"
+    },
+    {
+      "title": "주식·펀드 <b>청년</b> 상·하위층 보유액 차이 51배...양극화 심화",
+      "originallink": "http://www.newsfc.co.kr/news/articleView.html?idxno=83550",
+      "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83550",
+      "description": "박영삼 고려대 노동문제연구소 교수는 &quot;부모로부터의 상속·증여 등으로 여력이 있는 고(高)<b>자산</b>층 <b>청년</b>을 중심으로 <b>금융자산</b> 격차가 더욱 커질 수 있다&quot;며 &quot;저(低)<b>자산</b>·저소득 <b>청년</b>을 위한 <b>자산 형성</b> 지원 등을... ",
+      "pubDate": "Thu, 31 Dec 2026 09:50:00 +0900",
+      "category": "금융",
+      "source": "newsfc.co.kr"
+    },
+    {
+      "title": "<b>청년</b>층 2.5배 소득 격차, 주식·펀드선 '51배'",
+      "originallink": "https://www.safetimes.co.kr/news/articleView.html?idxno=249124",
+      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=249124",
+      "description": "박영삼 교수는 &quot;부모로부터의 상속·증여 등으로 여력이 있는 고<b>자산</b>층 <b>청년</b>을 중심으로 <b>금융자산</b> 격차가 더욱 커질 수 있다&quot;며 &quot;저<b>자산</b>·저소득 <b>청년</b>을 위한 <b>자산 형성</b> 지원 등을 통한 정부의 노력이 필요하다&quot;고... ",
+      "pubDate": "Thu, 31 Dec 2026 09:46:00 +0900",
+      "category": "금융",
+      "source": "safetimes.co.kr"
+    },
+    {
+      "title": "<b>청년</b> 주식<b>자산</b> '빈익빈 부익부'...순<b>자산</b> 따라 보유액 51배 격차",
+      "originallink": "https://www.youthdaily.co.kr/news/article.html?no=231843",
+      "link": "https://www.youthdaily.co.kr/news/article.html?no=231843",
+      "description": "박영삼 고려대 노동문제연구소 교수는 &quot;부모로부터 상속·증여 등으로 여력이 있는 고(高)<b>자산</b>층 <b>청년</b>을 중심으로 <b>금융자산</b> 격차가 더욱 커질 가능성이 있다&quot;며 &quot;저(低)<b>자산</b>·저소득 <b>청년</b>의 <b>자산 형성</b> 지원 등 정부... ",
+      "pubDate": "Thu, 31 Dec 2026 09:08:00 +0900",
+      "category": "금융",
+      "source": "youthdaily.co.kr"
+    },
+    {
+      "title": "<b>청년</b>층도 주식·펀드 '빈익빈 부익부'…상·하위 격차 51배",
+      "originallink": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261231.99099010257",
+      "link": "https://n.news.naver.com/mnews/article/658/0000165391?sid=101",
+      "description": "5배 차이를 보였다. 전문가들은 부동산뿐 아니라 <b>금융자산</b>에서도 계층 간 <b>자산</b> 불평등이 심화하는 만큼 저<b>자산</b>·저소득 <b>청년</b>을 위한 <b>자산형성</b> 지원 등에 정책 역량을 강화해야 한다고 지적한다. ·일부 연합뉴스",
+      "pubDate": "Thu, 31 Dec 2026 09:01:00 +0900",
+      "category": "금융",
+      "source": "kookje.co.kr"
+    },
+    {
+      "title": "<b>청년</b>층 주식·펀드 투자도 양극화…상·하위 보유액 51배 격차",
+      "originallink": "https://www.sentv.co.kr/article/view/sentv202612310006",
+      "link": "https://www.sentv.co.kr/article/view/sentv202612310006",
+      "description": "박영삼 교수는 “상속·증여 등을 통해 투자 여력을 확보한 고<b>자산</b> <b>청년</b>층을 중심으로 <b>금융자산</b> 격차가 더 벌어질 수 있다”며 “저<b>자산</b>·저소득 <b>청년</b>들의 <b>자산 형성</b>을 뒷받침하는 정부의 정책적 지원이... ",
+      "pubDate": "Thu, 31 Dec 2026 08:54:00 +0900",
+      "category": "금융",
+      "source": "sentv.co.kr"
+    },
+    {
+      "title": "<b>청년</b><b>월세</b> 지원 2027 소득 기준 274만원… <b>월세</b> 480만원 받는 신청 절차",
+      "originallink": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089364",
+      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089364",
+      "description": "예컨대 <b>월세</b> 30만원에 <b>청년 주거</b>급여 월차임분이 8만원이면 지원금은 12만원이 됩니다. 기초생활수급자와... <b>청약</b>통장 사본은 2026년 모집부터 필수 서류에서 빠졌습니다. 서류가 빠지면 15일 안에 보완해야 하고... ",
+      "pubDate": "Thu, 31 Dec 2026 08:46:00 +0900",
+      "category": "주거",
+      "source": "newsclaim.co.kr"
+    },
+    {
+      "title": "[이슈체크] <b>청년</b>층 투자<b>자산</b>도 양극화…주식·펀드 보유액 51배 차",
+      "originallink": "https://www.tfmedia.co.kr/news/article.html?no=210242",
+      "link": "https://www.tfmedia.co.kr/news/article.html?no=210242",
+      "description": "박영삼 교수는 &quot;부모로부터의 상속·증여 등으로 여력이 있는 고(高)<b>자산</b>층 <b>청년</b>을 중심으로 <b>금융자산</b> 격차가 더욱 커질 수 있다&quot;며 &quot;저(低)<b>자산</b>·저소득 <b>청년</b>을 위한 <b>자산 형성</b> 지원 등을 통한 정부의 노력이... ",
+      "pubDate": "Thu, 31 Dec 2026 08:16:00 +0900",
+      "category": "금융",
+      "source": "tfmedia.co.kr"
+    },
+    {
+      "title": "뭐든 할 수 있었던 정권 초반의 동력, ‘별의 순간’이 스러지고 있다:...",
+      "originallink": "https://slownews.kr/172051",
+      "link": "https://slownews.kr/172051",
+      "description": "이재명(당시 민주당 대선 후보) 선거법 사건도 “조희대가 정치적 중립에 반하는 외관을 <b>형성</b>했다고 했는데... <b>금융</b>위원회는 가상<b>자산</b> 거래소 주주 지분율을 최대 20%로 제한하는 법안을 발의한 상태다. 네이버가... ",
+      "pubDate": "Thu, 31 Dec 2026 07:50:00 +0900",
+      "category": "금융",
+      "source": "slownews.kr"
+    },
+    {
+      "title": "내년 주택시장, 매물 늘어도 매수여력 감소",
+      "originallink": "https://www.sidae.com/article/2026123014114789923",
+      "link": "https://n.news.naver.com/mnews/article/417/0001169770?sid=101",
+      "description": "집 크기를 줄이는 <b>주거</b> 다운사이징이 예상된다. 외곽보다 중심 지역이 더 하락하는 '코어 디스카운트(Core... 무주택 서민과 <b>청년</b>을 위한 공공임대를 늘리고 세입자 정책금융과 <b>월세</b> 세액공제를 확대해야 한다. -재건축... ",
+      "pubDate": "Thu, 31 Dec 2026 06:00:00 +0900",
+      "category": "주거",
+      "source": "sidae.com"
+    },
+    {
+      "title": "&lt;대한경제&gt; 선정 [2026 주택ㆍ분양시장 10대 뉴스] 안 팔리는 지방… 서...",
+      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301532027550395",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301532027550395",
+      "description": "국민 <b>주거</b>안정을 위해 금융ㆍ조세부담 완화와 비<b>주거</b>용 유휴부지 등의 용도전환 허용 등 제도 개선이... 2022년 9월 말 2851만8236좌와 비교하면 4년 만에 282만3332좌(9.9%)가 줄었다.정부가 <b>청년</b>주택드림 <b>청약</b>통장 가입... ",
+      "pubDate": "Thu, 31 Dec 2026 05:22:00 +0900",
+      "category": "주거",
+      "source": "dnews.co.kr"
+    },
+    {
+      "title": "망원역 5분 거리 풀옵션 신축… <b>월세</b> 40만원에 <b>청년</b> 몰렸다",
+      "originallink": "https://www.fnnews.com/news/202612301822304050",
+      "link": "https://n.news.naver.com/mnews/article/014/0005626887?sid=101",
+      "description": "전<b>월세</b> 부담이 커지면서 매입임대주택의 인기도 높아지고 있다. LH에 따르면 서울 <b>청년</b> 매입임대주택의 평균 <b>청약</b> 경쟁률은 지난 2020년 44대 1에서 지난해 130대 1로 5년 새 3배 가까이 뛰었다. 같은 기간 신혼·신생아... ",
+      "pubDate": "Wed, 30 Dec 2026 18:24:00 +0900",
+      "category": "주거",
+      "source": "fnnews.com"
     },
     {
       "title": "2027년 달라지는 부동산제도…전세대출 조이고 <b>월세</b>공제 늘린다",
@@ -512,15 +755,6 @@
       "source": "ktv.go.kr"
     },
     {
-      "title": "[SV 리포트] 경기에서 대전까지…하나은행, 지역 <b>청년 금융</b> 문턱 낮춘다",
-      "originallink": "https://www.socialvalue.kr/news/view/1065590432917975",
-      "link": "https://www.socialvalue.kr/news/view/1065590432917975",
-      "description": "하나은행은 대출뿐 아니라 <b>청년</b>들의 <b>자산 형성</b>과 관리도 지원한다. 복합지원센터에서 서민<b>금융</b>진흥원, 신용회복위원회 등과 함께 <b>금융</b>·채무조정·고용·복지 상담을 연계하고, 지역 <b>청년</b>을 대상으로 <b>금융</b>교육과... ",
-      "pubDate": "Wed, 30 Dec 2026 07:06:00 +0900",
-      "category": "금융",
-      "source": "socialvalue.kr"
-    },
-    {
       "title": "국세청, 2026년 귀속 연말정산 혜택…<b>청년</b>·신혼부부·양육 가구 절세 폭...",
       "originallink": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437265",
       "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437265",
@@ -539,87 +773,6 @@
       "source": "mk.co.kr"
     },
     {
-      "title": "한화<b>자산</b>운용, '사람 살리는 <b>금융</b>' 캠페인 동참",
-      "originallink": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509723",
-      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509723",
-      "description": "보호시설을 퇴소한 지 4~8년이 지난 자립<b>청년</b>에게 <b>금융</b>교육과 자립지원금을 제공해 <b>자산 형성</b>과 관리에 필요한 역량을 키울 수 있도록 돕는다. 교육은 자립지원금 지급과 사전 오리엔테이션을 시작으로 <b>금융</b>교육 3회... ",
-      "pubDate": "Tue, 29 Dec 2026 15:56:00 +0900",
-      "category": "금융",
-      "source": "enewstoday.co.kr"
-    },
-    {
-      "title": "[FR인터뷰] 전현희 의원 &quot;<b>청년</b>창업 <b>금융</b>사다리 1조원…국민<b>금융</b>기본권 ...",
-      "originallink": "http://www.financialreview.co.kr/news/articleView.html?idxno=47590",
-      "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47590",
-      "description": "국회 정무위원회 전현희 더불어민주당 의원./사진=어기선 기자 <b>청년</b>들의 창업 도전을 가로막았던 <b>금융</b>의... - <b>청년</b> 정책에 꾸준히 관심을 가져온 것은 <b>청년</b>들이 일자리와 주거, <b>자산 형성</b> 등 여러 문제로 출발선부터... ",
-      "pubDate": "Tue, 29 Dec 2026 15:34:00 +0900",
-      "category": "금융",
-      "source": "financialreview.co.kr"
-    },
-    {
-      "title": "[<b>금융</b>권 이모저모]한화<b>자산</b>운용, '사람 살리는 <b>금융</b>' 릴레이 캠페인 동...",
-      "originallink": "https://www.businessplus.kr/news/articleView.html?idxno=122232",
-      "link": "https://www.businessplus.kr/news/articleView.html?idxno=122232",
-      "description": "한화<b>자산</b>운용은 2024년부터 보호시설을 떠난 <b>청년</b>들의 <b>자산 형성</b>과 관리를 돕기 위해 '한화<b>자산</b>운용과 함께하는 자립<b>청년 금융</b>교육'을 운영하고 있다. 보호시설에서 독립한 지 4년 이상 8년 이하인 <b>청년</b>들에게... ",
-      "pubDate": "Tue, 29 Dec 2026 12:24:00 +0900",
-      "category": "금융",
-      "source": "businessplus.kr"
-    },
-    {
-      "title": "한화<b>자산</b>운용, 사람 살리는 <b>금융</b> 릴레이 캠페인 동참",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=762602",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=762602",
-      "description": "보호시설을 퇴소한 뒤 4~8년이 지난 자립<b>청년</b>에게 <b>금융</b>교육과 자립지원금을 제공해 올바른 <b>자산 형성</b>과 관리 능력을 갖출 수 있도록 돕는 프로그램이다. 교육 과정은 자립지원금 지급을 비롯해 사전 오리엔테이션, 총... ",
-      "pubDate": "Tue, 29 Dec 2026 12:16:00 +0900",
-      "category": "금융",
-      "source": "econovill.com"
-    },
-    {
-      "title": "한화<b>자산</b>운용, '사람 살리는 <b>금융</b>' 동참…포용<b>금융</b> 실천",
-      "originallink": "http://www.newswatch.kr/news/articleView.html?idxno=82491",
-      "link": "http://www.newswatch.kr/news/articleView.html?idxno=82491",
-      "description": "<b>금융</b>교육과 임직원 멘토링, 자립지원금 등을 통해 <b>청년</b>들의 안정적인 <b>자산 형성</b>과 <b>금융</b>관리 역량 강화를 지원한다. 3년간 총 36명의 자립<b>청년</b>이 교육에 참여했으며 임직원 27명이 <b>금융</b>교육 강사와 멘토로 활동했다. 임동준... ",
-      "pubDate": "Tue, 29 Dec 2026 11:04:00 +0900",
-      "category": "금융",
-      "source": "newswatch.kr"
-    },
-    {
-      "title": "KB증권, <b>청년</b>의 경제적 자립 돕는 따뜻한 <b>금융</b>…'사람 살리는 <b>금융</b>' 동참",
-      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=143316",
-      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143316",
-      "description": "| 이코노미사이언스 박성현 기자 | KB증권이 <b>금융</b>교육을 통한 <b>청년</b>의 경제적 자립과 <b>금융</b> 취약계층의 안전한... 안정적인 <b>자산 형성</b>뿐 아니라 <b>금융</b>사기와 불법 사<b>금융</b> 피해를 예방하는 데도 도움이 된다. KB증권은 증권업의... ",
-      "pubDate": "Tue, 29 Dec 2026 10:48:00 +0900",
-      "category": "금융",
-      "source": "e-science.co.kr"
-    },
-    {
-      "title": "[경제소식] DL, 연말 공간 마케팅 확대..디타워 넘어 호텔·아크로 라운...",
-      "originallink": "http://www.4th.kr/news/articleView.html?idxno=2125106",
-      "link": "http://www.4th.kr/news/articleView.html?idxno=2125106",
-      "description": "강수가 멈춘 이후에도 도로 표면이 얼어붙거나 육안으로 식별하기 어려운 블랙아이스가 <b>형성</b>될 수 있어... <b>금융</b>사기 피해 예방을 위한 교육을 비롯해 대학생 대상 <b>금융</b>교육과 자립준비<b>청년</b>을 위한 <b>금융</b>·<b>자산</b>관리 교육... ",
-      "pubDate": "Tue, 29 Dec 2026 10:42:00 +0900",
-      "category": "금융",
-      "source": "4th.kr"
-    },
-    {
-      "title": "[특별기고] 이재명 정부의 부동산 대책이 대한민국의 마지막 희망이다",
-      "originallink": "https://www.sejungilbo.com/news/articleView.html?idxno=61748",
-      "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61748",
-      "description": "수많은 <b>청년</b>이 '헬조선'이라고 아우성치기 시작한 지 10여 년이 훨씬 지났고, 이제는 '이생망'이라며 절망하고... 주택 마련 역시 전세금이나 갭투자 등 위험한 수단이 아니라 건전한 <b>금융자산 형성</b>을 통해 이뤄질 수 있어야... ",
-      "pubDate": "Tue, 29 Dec 2026 09:08:00 +0900",
-      "category": "금융",
-      "source": "sejungilbo.com"
-    },
-    {
-      "title": "임동준 한화운용 대표, ‘사람 살리는 <b>금융</b>’ 캠페인 동참",
-      "originallink": "https://www.sedaily.com/article/20131913?ref=naver",
-      "link": "https://n.news.naver.com/mnews/article/011/0004697411?sid=101",
-      "description": "지난 <b>청년</b>에게 <b>금융</b>교육과 자립지원금을 제공하는 프로그램이다. 교육과 임직원 멘토링, 학습 콘텐츠 제작 등을 통해 <b>자산 형성</b>과 관리 역량을 키우도록 지원한다. 올해 3기까지 자립<b>청년</b> 총 36명이 참여했으며, 임직원... ",
-      "pubDate": "Tue, 29 Dec 2026 08:50:00 +0900",
-      "category": "금융",
-      "source": "sedaily.com"
-    },
-    {
       "title": "대중교통 소득공제 폐지… 내년 1월 1일 사용분부터 신용 15%·체크 30%",
       "originallink": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088919",
       "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088919",
@@ -627,87 +780,6 @@
       "pubDate": "Tue, 29 Dec 2026 08:12:00 +0900",
       "category": "주거",
       "source": "newsclaim.co.kr"
-    },
-    {
-      "title": "[<b>금융</b>픽] NH올원뱅크, '가상<b>자산</b> 포트폴리오' 서비스 오픈 外",
-      "originallink": "https://www.newsian.co.kr/news/articleView.html?idxno=104003",
-      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104003",
-      "description": "◆ NH올원뱅크, '가상<b>자산</b> 포트폴리오' 서비스 오픈 NH농협은행은 NH올원뱅크에 국내·외 가상<b>자산</b> 한눈에... 'KB<b>금융</b>캠프'는 수능을 마친 <b>청년</b>들이 <b>금융</b>에 대한 이해를 높이고 올바른 <b>금융</b>습관을 <b>형성</b>할 수 있도록 마련된... ",
-      "pubDate": "Mon, 28 Dec 2026 18:22:00 +0900",
-      "category": "금융",
-      "source": "newsian.co.kr"
-    },
-    {
-      "title": "KB국민은행, 수능 마친 <b>청년</b> 100명 대상 'KB<b>금융</b>캠프' 참가자 모집",
-      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331563",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331563",
-      "description": "KB<b>자산</b>운용과 공동으로 '제2회 수능 끝! 미래 준비 스타트(START) KB<b>금융</b>캠프' 참가자를 모집한다고 28일 밝혔다. 이번 캠프는 사회 진출을 앞둔 <b>청년</b>들이 <b>금융</b>에 대한 기초 지식을 쌓고 합리적인 소비·저축 습관을 <b>형성</b>할... ",
-      "pubDate": "Mon, 28 Dec 2026 17:46:00 +0900",
-      "category": "금융",
-      "source": "pointdaily.co.kr"
-    },
-    {
-      "title": "[2027 <b>금융</b>정책 리뷰 ① <b>금융</b>소비자] 돈 빌리는 법도, 돈 모으는 법도 달...",
-      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=143570",
-      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143570",
-      "description": "정부는 새해 총 3조7000억원의 재정을 투입해 정책대출과 보증, 이자지원, 채무조정 등을 포함한 31조원 규모의 서민<b>금융</b>을 공급한다. <b>청년</b>층의 <b>자산 형성</b> 지원을 확대하고 국내 자본시장 투자를 유도하기 위한 새로운... ",
-      "pubDate": "Mon, 28 Dec 2026 17:24:00 +0900",
-      "category": "금융",
-      "source": "newslock.co.kr"
-    },
-    {
-      "title": "[더밸류 브리핑] 오늘의 KB국민은행 소식...공동구매정기예금·KB<b>금융</b>캠...",
-      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=204826",
-      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204826",
-      "description": "◆ 수능 응시자 대상 ‘KB<b>금융</b>캠프’ 100명 모집…체험형 프로그램 확대 KB국민은행이 KB<b>자산</b>운용과 함께... 마친 <b>청년</b>들이 <b>금융</b>에 대한 이해를 높이고 올바른 <b>금융</b>습관을 <b>형성</b>할 수 있도록 마련된 체험형 <b>금융</b>교육... ",
-      "pubDate": "Mon, 28 Dec 2026 17:00:00 +0900",
-      "category": "금융",
-      "source": "thevaluenews.co.kr"
-    },
-    {
-      "title": "KB국민은행, 2027학년도 수능 응시자 대상 <b>금융</b>교육 확대…'KB<b>금융</b>캠프'...",
-      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=213734",
-      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213734",
-      "description": "이번 캠프는 수능 이후 사회 진출을 준비하는 <b>청년</b>들이 <b>금융</b>에 대한 이해를 높이고 올바른 <b>금융</b>습관을 <b>형성</b>할 수 있도록 마련됐다. KB국민은행과 KB<b>자산</b>운용이 함께 운영하며, 캠프는 내년 1월 28일 KB국민은행 신관... ",
-      "pubDate": "Mon, 28 Dec 2026 16:56:00 +0900",
-      "category": "금융",
-      "source": "lcnews.co.kr"
-    },
-    {
-      "title": "수능 끝난 <b>청년</b>들 <b>금융</b> 배운다…KB국민은행 캠프 참가자 모집",
-      "originallink": "https://www.seoultimes.news/news/article.html?no=2000104083",
-      "link": "https://www.seoultimes.news/news/article.html?no=2000104083",
-      "description": "수능 마친 <b>청년</b>의 <b>금융</b> 이해·<b>금융</b>습관 <b>형성</b>을 도와 KB스타뱅킹 이벤트 페이지서 1월 10일까지 접수 <b>금융</b>독립 퀘스트 등 직접 참여하는 프로그램을 늘려 [서울타임즈뉴스 = 최남주 기자] KB국민은행은 KB<b>자산</b>운용과... ",
-      "pubDate": "Mon, 28 Dec 2026 16:36:00 +0900",
-      "category": "금융",
-      "source": "seoultimes.news"
-    },
-    {
-      "title": "30대 순<b>자산</b> 4년 새 6700만원 줄어...<b>청년</b>미래적금 '고소득층 지원' 우려",
-      "originallink": "https://www.newspim.com/news/view/20261228000837",
-      "link": "https://www.newspim.com/news/view/20261228000837",
-      "description": "<b>금융</b>위원회는 최근 내년도 확정 예산을 발표하면서 &quot;보다 많은 <b>청년</b>에게 <b>자산형성</b> 기회를 제공하고, 지원의 실효성을 높이기 위해 가입 대상과 정부기여금 혜택을 확대한다&quot;고 설명했다. 정부는 지난 22일... ",
-      "pubDate": "Mon, 28 Dec 2026 16:21:00 +0900",
-      "category": "금융",
-      "source": "newspim.com"
-    },
-    {
-      "title": "KB국민은행, 수능 응시자 대상 <b>금융</b>캠프…100명 모집",
-      "originallink": "https://www.businessplus.kr/news/articleView.html?idxno=122186",
-      "link": "https://www.businessplus.kr/news/articleView.html?idxno=122186",
-      "description": "그래픽=KB국민은행 KB국민은행은 28일 KB<b>자산</b>운용과 함께 2027학년도 대학수학능력시험(수능) 응시자를... KB<b>금융</b>캠프는 수능을 마친 <b>청년</b>들의 <b>금융</b> 이해도를 높이고 올바른 <b>금융</b>습관 <b>형성</b>을 돕기 위해 마련된 체험형... ",
-      "pubDate": "Mon, 28 Dec 2026 16:20:00 +0900",
-      "category": "금융",
-      "source": "businessplus.kr"
-    },
-    {
-      "title": "KB국민은행, 목돈 운용 공동구매정기예금 선보여…수능생 대상 KB<b>금융</b>캠...",
-      "originallink": "https://www.newstnt.com/news/articleView.html?idxno=736047",
-      "link": "https://www.newstnt.com/news/articleView.html?idxno=736047",
-      "description": "고객의 <b>자산</b> 관리에 도움이 되는 다양한 <b>금융</b> 상품을 선보이겠다&quot;고 전했다. 더불어 KB국민은행은... KB<b>금융</b>캠프는 수능을 마친 <b>청년</b>이 <b>금융</b> 지식을 쌓고 올바른 경제 습관을 <b>형성</b>하도록 기획된 체험형 교육... ",
-      "pubDate": "Mon, 28 Dec 2026 16:00:00 +0900",
-      "category": "금융",
-      "source": "newstnt.com"
     },
     {
       "title": "내년 부동산 제도 대폭 손질…세금·대출·<b>청약</b> 달라진다",
@@ -771,78 +843,6 @@
       "pubDate": "Thu, 24 Dec 2026 13:56:00 +0900",
       "category": "주거",
       "source": "1conomynews.co.kr"
-    },
-    {
-      "title": "“모르면 손해” 연봉 8000만원 미만 직장인들 희소식…2월 월급 더 받으...",
-      "originallink": "https://www.sedaily.com/article/20130543?ref=naver",
-      "link": "https://n.news.naver.com/mnews/article/011/0004696182?sid=101",
-      "description": "올해 귀속 연말정산부터는 주소지가 다른 무주택 맞벌이 주말부부가 각자 <b>월세</b>액 세액공제를 받을 수... 국세청은 사회 초년생의 경제적 부담을 덜어주기 위해 <b>청년</b> 근로자가 꼭 알아야 할 취업·<b>주거</b>·혼인 관련... ",
-      "pubDate": "Thu, 24 Dec 2026 08:33:00 +0900",
-      "category": "주거",
-      "source": "sedaily.com"
-    },
-    {
-      "title": "왜 매년 나만 토해낼까?…‘13월의 월급’ 제대로 받으려면",
-      "originallink": "https://www.nongmin.com/article/20261222500172",
-      "link": "https://n.news.naver.com/mnews/article/662/0000111360?sid=101",
-      "description": "일정 요건을 충족한 총급여 8000만원 이하 무주택 근로자는 연간 <b>월세</b>액 1000만원을 한도로 15~17%의 세액공제를 받을 수 있다. 주택<b>청약</b>종합저축 납입액에 대한 소득공제도 챙겨볼 만하다. <b>청년</b>층이라면 ‘중소기업... ",
-      "pubDate": "Thu, 24 Dec 2026 04:01:00 +0900",
-      "category": "주거",
-      "source": "nongmin.com"
-    },
-    {
-      "title": "[더나은미래 경제브리핑] “한국은행 세종·농협 전북 간다” 공공기관...",
-      "originallink": "https://futurechosun.com/?p=170583",
-      "link": "https://futurechosun.com/?p=170583",
-      "description": "위해 <b>청년</b> 근로자가 꼭 알아야 할 취업·<b>주거</b>·혼인 관련 연말정산 공제·감면을 23일 안내했다. ‘중소기업... <b>월세</b>액 세액공제는 총급여 8000만 원 이하 무주택 세대주가 기준시가 4억 원 이하 또는 국민주택규모(85... ",
-      "pubDate": "Wed, 23 Dec 2026 18:28:00 +0900",
-      "category": "주거",
-      "source": "futurechosun.com"
-    },
-    {
-      "title": "중소기업 <b>청년</b> 5년간 소득세 90% 감면",
-      "originallink": "https://www.busan.com/view/busan/view.php?code=2026122318190437350",
-      "link": "https://n.news.naver.com/mnews/article/082/0001413246?sid=101",
-      "description": "국세청은 <b>청년</b> 근로자가 꼭 알아야 할 취업·<b>주거</b>·혼인 관련 연말정산 공제·감면을 23일 안내했다.... 낸 <b>월세</b>액에 대해선 17% 또는 15% 세액을 공제한다. 연 1000만 원 한도내에서다. 한해 1000만 원을 <b>월세</b>로 냈다면... ",
-      "pubDate": "Wed, 23 Dec 2026 18:24:00 +0900",
-      "category": "주거",
-      "source": "busan.com"
-    },
-    {
-      "title": "중소기업 취업 <b>청년</b>, 5년 간 소득세 90% 감면…연 200만 원 한도",
-      "originallink": "https://www.korea.kr/news/policyNewsView.do?newsId=148978646&call_from=naver_news",
-      "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978646&call_from=naver_news",
-      "description": "<b>월세</b>액의 15~17%를 세액공제받을 수 있다. 전세자금 대출 원리금과 주택<b>청약</b>종합저축 납입액도 일정 요건을 충족하면 소득공제가 가능하다. 국세청은 사회 초년생 <b>청년</b>들의 경제적 부담을 덜어주기 위한 취업·<b>주거</b>... ",
-      "pubDate": "Wed, 23 Dec 2026 18:18:00 +0900",
-      "category": "주거",
-      "source": "korea.kr"
-    },
-    {
-      "title": "국세청, <b>청년</b> 지갑 지키는 알짜 세금 혜택 총정리",
-      "originallink": "http://www.gndomin.com/news/articleView.html?idxno=502470",
-      "link": "http://www.gndomin.com/news/articleView.html?idxno=502470",
-      "description": "최근 국세청은 사회 초년생 <b>청년</b>의 경제적 부담을 덜어주기 위해 '중소기업 취업자 소득세 감면'부터 <b>월세</b>... <b>주거</b>비 부담 완화를 위한 <b>월세</b>액 세액공제는 총급여 8000만원 이하 무주택 세대주가 기준 시가 4억원 이하... ",
-      "pubDate": "Wed, 23 Dec 2026 18:05:00 +0900",
-      "category": "주거",
-      "source": "gndomin.com"
-    },
-    {
-      "title": "사회 초년생 연말정산 ‘절세 혜택’ 놓치지 마세요",
-      "originallink": "http://www.jndn.com/article.php?aid=1798015948445550004",
-      "link": "http://www.jndn.com/article.php?aid=1798015948445550004",
-      "description": "<b>청년</b>들의 <b>주거</b>비 부담을 덜어주기 위한 다양한 공제 혜택도 마련돼 있다. 총급여 8천만원 이하인 무주택 근로자가 기준시가 4억원 이하 또는 국민주택규모(85㎡) 이하의 주택에 거주하면 <b>월세</b>액 세액공제를 받을 수... ",
-      "pubDate": "Wed, 23 Dec 2026 17:56:00 +0900",
-      "category": "주거",
-      "source": "jndn.com"
-    },
-    {
-      "title": "&quot;가만히 있으면 그대로 날린다&quot;… '13월의 월급' 사수 전략",
-      "originallink": "http://www.cctimes.kr/news/articleView.html?idxno=944025",
-      "link": "http://www.cctimes.kr/news/articleView.html?idxno=944025",
-      "description": "◇자취방 <b>월세</b>부터 <b>청약</b>저축까지 '<b>주거</b> 3종 패키지' <b>주거</b>비 부담이 큰 <b>청년</b> 무주택 세대주는 세 가지 공제를 겹치지 않게 챙겨야 한다. 우선 <b>월세</b>다. 총급여 8000만원 이하 무주택 세대주가 기준시가 4억원 이하 또는 85... ",
-      "pubDate": "Wed, 23 Dec 2026 17:52:00 +0900",
-      "category": "주거",
-      "source": "cctimes.kr"
     }
   ]
 }
